@@ -1,0 +1,2 @@
+pydantic==2.14.4
+pypdfium2==5.16.0

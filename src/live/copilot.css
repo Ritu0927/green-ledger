@@ -1,0 +1,72 @@
+.live .copilot {
+  border-left: 4px solid var(--accent-teal);
+  min-width: 0;
+}
+.copilot small,
+.copilot details {
+  display: block;
+  color: #50637a;
+  font-size: 0.82rem;
+}
+.copilot input {
+  flex: 1 1 250px;
+}
+.live .copilot select {
+  max-width: 100%;
+  width: min(420px, 100%);
+}
+.live .cp-prompt {
+  padding: 0;
+  background: none;
+  border: none;
+  color: #116863;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.87rem;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cp-answer {
+  border-top: 1px solid #d5e3eb;
+  padding: 18px 0;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.cp-answer p,
+.cp-answer h3 {
+  margin: 0;
+}
+.cp-total {
+  display: grid;
+  grid-template-columns: 1.4fr repeat(3, 1fr);
+  gap: 12px;
+  padding: 16px;
+  background: #eff8f6;
+  border-radius: 10px;
+  font-weight: 650;
+  color: #074c49;
+  font-variant-numeric: tabular-nums;
+}
+.cp-sources a {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid #dfebf0;
+  padding: 10px 4px;
+}
+.cp-sources a:hover {
+  background: #f3f8fb;
+}
+.cp-sources span:last-child {
+  text-align: right;
+}
+@media (max-width: 650px) {
+  .cp-total {
+    grid-template-columns: 1fr 1fr;
+  }
+  .cp-sources a {
+    flex-wrap: wrap;
+  }
+}

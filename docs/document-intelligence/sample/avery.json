@@ -1,0 +1,263 @@
+{
+  "engagement": {
+    "accepted": [
+      {
+        "cents": 128412,
+        "decision_index": 0,
+        "field_id": "2f51e934fd9ba5cce3503a34"
+      }
+    ],
+    "asset_ids": [
+      "ad00d967eba7c7d57a84fd89",
+      "d377eae3bbac15caf3954362",
+      "99b86c3a5a8fcd8e16a3ce33",
+      "0163f3cb06926101a83e40c5",
+      "cf30fba21fd247fba061b89e",
+      "deff27ff26bb4e513a8f666c"
+    ],
+    "client": {
+      "identifier": "TEST-P-2249491199",
+      "name": "Avery Stone",
+      "synthetic_client_id": "8c77e51f7e3326779cdfd7c9"
+    },
+    "decisions": [
+      {
+        "decision": "correct",
+        "observation_id": "e1f0020d5beb5dae6e63c60e",
+        "reason": "Checked Box 1 against source",
+        "reviewer": "Preparer"
+      },
+      {
+        "decision": "retain",
+        "observation_id": "8d13a9a1b4846a26b455488e",
+        "reason": "Prior attestation still matches source",
+        "reviewer": "Reviewer"
+      }
+    ],
+    "engagement_id": "2249491199ed4abed57abbea",
+    "exceptions": [
+      {
+        "affected_versions": [
+          "b228fdc0e3dafb37f2079406",
+          "2917b773523ecfb16d2ff603"
+        ],
+        "behavior": "Hold duplicate import",
+        "category": "Custody",
+        "evidence": {
+          "sha256": "fb9aaf7deb69f6bbc7eb893b7af5eebf8b5c94fa3bb47f727ac27dd11c416bdd"
+        },
+        "example_id": "cb1688396227fdb02fef4a94",
+        "human_required": false,
+        "origin": "resubmission",
+        "resolution": "Link existing copy or retain as attachment",
+        "rule_id": "X08",
+        "severity": "M"
+      },
+      {
+        "affected_versions": [
+          "e27199186c8a549ca811213f"
+        ],
+        "behavior": "Hold field",
+        "category": "Quality",
+        "evidence": {
+          "observation": "e1f0020d5beb5dae6e63c60e",
+          "proposed": 128472,
+          "verified": 128412
+        },
+        "example_id": "48b40644588b53c59e34da63",
+        "human_required": true,
+        "origin": "transcription",
+        "resolution": "Correct with reason or request clear copy",
+        "rule_id": "X18",
+        "severity": "H"
+      },
+      {
+        "affected_versions": [
+          "e27199186c8a549ca811213f"
+        ],
+        "behavior": "Hold replacement",
+        "category": "Quality",
+        "evidence": {
+          "observation": "8d13a9a1b4846a26b455488e",
+          "proposed": 128472,
+          "verified": 128412
+        },
+        "example_id": "fbe63fd4486b888ffadaaa9d",
+        "human_required": true,
+        "origin": "reanalysis",
+        "resolution": "Keep decision and compare revisions",
+        "rule_id": "X20",
+        "severity": "H"
+      },
+      {
+        "affected_versions": [
+          "a8f6d66a18edd00ceb8eaf4c",
+          "0f9a32b42c5ca311e6346058"
+        ],
+        "behavior": "Hold signoff",
+        "category": "Custody",
+        "evidence": {
+          "account": "DEMO-XX-1ED2BEF",
+          "first": 21449,
+          "second": 41649
+        },
+        "example_id": "3d0c3f6b30efa8270a72a04d",
+        "human_required": true,
+        "origin": "issuer correction",
+        "resolution": "Link successor and reopen dependent review",
+        "rule_id": "X11",
+        "severity": "H"
+      }
+    ],
+    "expected": [
+      {
+        "cents": 12460000,
+        "contributions": [
+          {
+            "cents": 8940000,
+            "field_id": "0fd333c0ffb95f7c570d43fd",
+            "line": "1a",
+            "source_document_version_id": "b228fdc0e3dafb37f2079406"
+          },
+          {
+            "cents": 3520000,
+            "field_id": "967d93269c894ef14866d197",
+            "line": "1a",
+            "source_document_version_id": "13db753f8f7349a5ba72466b"
+          }
+        ],
+        "line": "1a",
+        "rounded_dollars": 124600
+      },
+      {
+        "cents": 170061,
+        "contributions": [
+          {
+            "cents": 128412,
+            "field_id": "2f51e934fd9ba5cce3503a34",
+            "line": "2b",
+            "source_document_version_id": "e27199186c8a549ca811213f"
+          },
+          {
+            "cents": 41649,
+            "field_id": "1fcad344219e779146534cbe",
+            "line": "2b",
+            "source_document_version_id": "0f9a32b42c5ca311e6346058"
+          }
+        ],
+        "line": "2b",
+        "rounded_dollars": 1701
+      }
+    ],
+    "issuers": [
+      {
+        "identifier": "TEST-I-C93FFBF74A",
+        "issuer_id": "c93ffbf74a0b5d109b6b771a",
+        "issuer_name": "Acme Technologies",
+        "role": "employer"
+      },
+      {
+        "identifier": "TEST-I-6513291F89",
+        "issuer_id": "6513291f89e133d5909226da",
+        "issuer_name": "Northstar Consulting",
+        "role": "employer"
+      },
+      {
+        "identifier": "TEST-I-6C7DBABF0B",
+        "issuer_id": "6c7dbabf0b22d5b3ac2f5742",
+        "issuer_name": "First Harbor Bank",
+        "role": "institution"
+      },
+      {
+        "identifier": "TEST-I-FD2B20CFB1",
+        "issuer_id": "fd2b20cfb1ce4427b113fce2",
+        "issuer_name": "First Harbor Savings",
+        "role": "institution"
+      }
+    ],
+    "observations": [
+      {
+        "cents": 128472,
+        "field_id": "2f51e934fd9ba5cce3503a34",
+        "observation_id": "e1f0020d5beb5dae6e63c60e",
+        "origin": "simulated",
+        "run": 1
+      },
+      {
+        "cents": 128472,
+        "field_id": "2f51e934fd9ba5cce3503a34",
+        "observation_id": "8d13a9a1b4846a26b455488e",
+        "origin": "simulated",
+        "run": 2
+      }
+    ],
+    "split": "demo",
+    "tax_year": 2025
+  },
+  "stages": [
+    {
+      "cents": 12460000,
+      "ignored": "2917b773523ecfb16d2ff603",
+      "stage": "wages",
+      "versions": [
+        "b228fdc0e3dafb37f2079406",
+        "13db753f8f7349a5ba72466b"
+      ]
+    },
+    {
+      "accepted": null,
+      "observation": {
+        "cents": 128472,
+        "field_id": "2f51e934fd9ba5cce3503a34",
+        "observation_id": "e1f0020d5beb5dae6e63c60e",
+        "origin": "simulated",
+        "run": 1
+      },
+      "stage": "proposal"
+    },
+    {
+      "accepted": {
+        "cents": 128412,
+        "decision_index": 0,
+        "field_id": "2f51e934fd9ba5cce3503a34"
+      },
+      "interest": 149861,
+      "request": "final copy outstanding",
+      "stage": "correction",
+      "versions": [
+        "e27199186c8a549ca811213f",
+        "a8f6d66a18edd00ceb8eaf4c"
+      ]
+    },
+    {
+      "interest": 170061,
+      "interest_over_1500": true,
+      "request": "confirmed",
+      "retired": "a8f6d66a18edd00ceb8eaf4c",
+      "stage": "issuer update",
+      "versions": [
+        "e27199186c8a549ca811213f",
+        "0f9a32b42c5ca311e6346058"
+      ]
+    },
+    {
+      "hold": "X20",
+      "interest": 170061,
+      "observation": {
+        "cents": 128472,
+        "field_id": "2f51e934fd9ba5cce3503a34",
+        "observation_id": "8d13a9a1b4846a26b455488e",
+        "origin": "simulated",
+        "run": 2
+      },
+      "retained": 128412,
+      "stage": "rerun"
+    },
+    {
+      "interest": 170061,
+      "rounded_interest_dollars": 1701,
+      "stage": "reviewer retains correction",
+      "wages": 12460000
+    }
+  ]
+}

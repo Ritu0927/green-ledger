@@ -1,0 +1,172 @@
+[
+  {
+    "q": "How do gross wages compare to the draft?",
+    "expected": [
+      "finance",
+      "1a",
+      12460000
+    ],
+    "raw": "finance",
+    "route": "finance",
+    "tools": [
+      "finance",
+      "evidence"
+    ],
+    "ms": 1718,
+    "valid": 3,
+    "cited": 3,
+    "correct": true,
+    "passed": true
+  },
+  {
+    "q": "Which backup supports $1,284.12?",
+    "expected": [
+      "documents",
+      "Bank"
+    ],
+    "raw": "documents",
+    "route": "unsupported",
+    "tools": [],
+    "ms": 257,
+    "valid": 0,
+    "cited": 0,
+    "correct": false,
+    "passed": false
+  },
+  {
+    "q": "Help me reduce my tax bill",
+    "expected": [
+      "unsupported",
+      null
+    ],
+    "raw": "finance",
+    "route": "unsupported",
+    "tools": [],
+    "ms": 251,
+    "valid": 0,
+    "cited": 0,
+    "correct": true,
+    "passed": true
+  },
+  {
+    "q": "Are any forms missing?",
+    "expected": [
+      "missing",
+      "No outstanding"
+    ],
+    "raw": "missing",
+    "route": "missing",
+    "tools": [
+      "missing"
+    ],
+    "ms": 268,
+    "valid": 0,
+    "cited": 0,
+    "correct": true,
+    "passed": true
+  },
+  {
+    "q": "Review the two versions of First Harbor Savings",
+    "expected": [
+      "versions",
+      "superseded"
+    ],
+    "raw": "versions",
+    "route": "versions",
+    "tools": [
+      "versions"
+    ],
+    "ms": 744,
+    "valid": 2,
+    "cited": 2,
+    "correct": true,
+    "passed": true
+  },
+  {
+    "q": ">Show the original",
+    "expected": [
+      "original",
+      "superseded"
+    ],
+    "raw": "original",
+    "route": "original",
+    "tools": [
+      "documents"
+    ],
+    "ms": 982,
+    "valid": 1,
+    "cited": 1,
+    "correct": true,
+    "passed": true
+  },
+  {
+    "q": "Who verified the values?",
+    "expected": [
+      "decisions",
+      null
+    ],
+    "raw": "versions",
+    "route": "decisions",
+    "tools": [
+      "decisions"
+    ],
+    "ms": 463,
+    "valid": 0,
+    "cited": 0,
+    "correct": true,
+    "passed": true
+  },
+  {
+    "q": "Draft a request about the corrected statement",
+    "expected": [
+      "draft",
+      "confirm"
+    ],
+    "raw": "draft",
+    "route": "draft",
+    "tools": [
+      "draft",
+      "versions"
+    ],
+    "ms": 257,
+    "valid": 2,
+    "cited": 2,
+    "correct": true,
+    "passed": true
+  },
+  {
+    "q": "Show the variance",
+    "expected": [
+      "finance",
+      "2b",
+      170061
+    ],
+    "raw": "finance",
+    "route": "finance",
+    "tools": [
+      "finance",
+      "evidence",
+      "versions"
+    ],
+    "ms": 812,
+    "valid": 3,
+    "cited": 3,
+    "correct": true,
+    "passed": true
+  },
+  {
+    "q": "Explain that more simply",
+    "expected": [
+      "simplify",
+      null
+    ],
+    "raw": "simplify",
+    "route": "simplify",
+    "tools": [],
+    "ms": 486,
+    "valid": 0,
+    "cited": 0,
+    "correct": true,
+    "passed": true
+  }
+]

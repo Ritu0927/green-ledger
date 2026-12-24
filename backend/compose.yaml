@@ -1,0 +1,20 @@
+name: green-ledger-local
+services:
+  postgres:
+    image: postgres:17.12-alpine
+    environment:
+      POSTGRES_USER: green
+      POSTGRES_PASSWORD: ${GL_DB_PASSWORD:?generate backend/.env first}
+      POSTGRES_DB: postgres
+    ports:
+      - "127.0.0.1:${GL_PORT:-55483}:5432"
+    volumes:
+      - green-db:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/01-green.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U green -d green_development"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+volumes:
+  green-db:

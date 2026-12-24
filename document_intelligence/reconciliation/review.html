@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Green Ledger · Reconciliation review</title>
+<style>/*SHARED*/
+main{max-width:1390px}h1{font-size:34px}header span{letter-spacing:1px}.steps{display:flex;gap:5px;overflow:auto;padding:12px 0 19px}.steps button{flex:1;white-space:nowrap;font-size:12px}.steps .active,#next{background:#115548;color:white}.totals{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}.totals button{text-align:left;padding:16px 20px}.totals b{display:block;font:30px Georgia;margin:4px 0}.totals .active{border:2px solid #08775e;background:#e3f6ed}.grid{grid-template-columns:55% 1fr}.entry{display:grid;width:100%;grid-template-columns:2fr 1fr 1fr;align-items:center;text-align:left;border:0;border-bottom:1px solid #e0e9e5;border-radius:0;padding:15px 18px}.entry.active{box-shadow:inset 4px 0 #08775e;background:#f0faf6}.entry b{text-align:right}.entry span{justify-self:end}.detail{line-height:1.8}.queue{margin:14px 0;padding:18px}.item{border-top:1px solid #dee7e3;padding:9px 0}.queue h2{margin-bottom:10px}summary{cursor:pointer;font-weight:600}.sheet img{height:auto}#notice{color:#854315}#nav{display:flex;align-items:center;gap:8px}.money{font-variant-numeric:tabular-nums}.line{gap:7px}.subtitle{font-size:12px}.paper{padding:12px}#evidence small{display:block}.steps button:hover{border-color:#08775e}@media(max-width:960px){.totals,.grid{display:block}.totals button{width:100%}.entry{font-size:12px;padding:10px}.entry .pill{white-space:normal}}
+</style>
+<header><div class="logo">G</div><strong>Green Ledger</strong> / Evidence review<span>2025 &nbsp; · &nbsp; FICTIONAL ENGAGEMENT</span></header>
+<main>
+<div class="line" style="padding:0"><div><small>Financial reconciliation</small><h1>Avery Stone</h1><p id="summary"></p></div><div id="nav"><button id="back">← Back</button><button id="next">Next stage →</button></div></div>
+<div class="steps" id="steps"></div><section id="totals" class="totals"></section>
+<section class="grid"><div><article><div class="line"><h2>Contribution ledger</h2><small id="line"></small></div><div id="entries"></div><div class="detail" id="detail"></div></article>
+<article class="queue"><h2>Review queue</h2><p class="subtitle">Independent trial entries intentionally differ. All review decisions are scripted.</p><div id="issues"></div></article>
+<article class="queue"><details open><summary>Decision history</summary><div id="log"></div></details></article></div>
+<article id="evidence"><div class="line"><h2 id="issuer"></h2><small id="page"></small></div><div class="paper"><div class="sheet"><img id="preview" alt="Fictional statement with source amount highlighted"><svg id="region" viewBox="0 0 612 792"></svg></div></div><div id="run" class="detail"></div></article></section>
+<footer>Native extraction · Integer cents preserved · Display rounded to whole dollars · No filing or tax calculations</footer></main>
+<script>
+const {frames,pages}=/*DATA*/,el=id=>document.getElementById(id),money=n=>n==null?'—':(n/100).toLocaleString('en-US',{style:'currency',currency:'USD'});
+let step=frames.length-1,line='2b',selected;
+function put(id,s){el(id).textContent=s}
+function button(id,label,active,fn){const b=document.createElement('button');b.className=active?'active':'';b.innerHTML=label;b.onclick=fn;el(id).append(b);return b}
+function render(){
+ const f=frames[step],all=Object.values(f.lines).flatMap(x=>x.entries);
+ if(!f.lines[line].entries.length)line='1a';
+ const l=f.lines[line],c=l.entries.find(x=>x.version===selected)||l.entries.find(x=>x.extracted!==x.original)||l.entries.find(x=>x.status==="included")||l.entries[0];
+ put('summary',all.length+' submissions · '+all.filter(x=>x.status==='included').length+' included · Revision '+f.revision);
+ for(const id of ['totals','entries','steps','issues','log'])el(id).replaceChildren();
+ frames.forEach((x,i)=>button('steps',(i+1)+' &nbsp;'+x.title,i===step,()=>{step=i;line=i?'2b':'1a';selected=undefined;render()}));
+ el('back').disabled=!step;put('next',step===frames.length-1?'Replay from start':'Next stage →');
+ for(const [key,label] of [['1a','Wages'],['2b','Interest income']]){
+ const t=f.lines[key];button('totals','<small>'+label+' · '+key+'</small><b>'+money(t.cents)+'</b><p>Display '+money(t.display_cents)+' &nbsp; · &nbsp; Trial '+money(t.entered)+' &nbsp; · &nbsp; Δ '+money(t.difference)+'</p>',key===line,()=>{line=key;selected=undefined;render()}).disabled=!t.entries.length}
+ put('line',line+' · '+l.status.replaceAll('_',' '));
+ for(const x of l.entries)button('entries','<strong>'+x.issuer+'</strong><span class="pill '+(x.status==='included'?'':'missing')+'">'+(x.status==='excluded'?x.reason:x.status)+'</span><b>'+money(x.amount)+'</b>',x===c,()=>{selected=x.version;render()}).classList.add('entry');
+ el('detail').innerHTML='<small>Selected field · '+c.field+'</small><br>Original '+money(c.original)+' &nbsp; / &nbsp; Latest '+money(c.extracted)+' &nbsp; / &nbsp; Accepted '+money(c.accepted)+'<br><b>'+c.reason+'</b>'+(c.extracted!==c.original?' · Injected test reading, not an OCR error':'');
+ put('issuer',c.issuer);put('page','Page '+c.page+' · Box 1');el('preview').src='data:image/png;base64,'+pages[c.version];
+ const [x,y,u,v]=c.box;el('region').innerHTML='<rect x="'+(x-4)+'" y="'+(y-4)+'" width="'+(u-x+8)+'" height="'+(v-y+8)+'" fill="#10a56a" fill-opacity=".18" stroke="#007557" stroke-width="2"/>';
+ put('run','Evidence · '+c.provider+' · '+c.version+' · '+(c.accepted_by||'No professional acceptance'));
+ for(const issue of f.issues){const d=document.createElement('div');d.className='item';d.textContent=issue.rule+' · '+issue.key.split(':').pop().replace(/[a-f0-9]{24}/g,id=>all.find(x=>x.version===id)?.issuer||id.slice(0,6))+' · '+issue.detail+' — '+issue.resolution;el('issues').append(d)}
+ for(const e of f.history.slice().reverse()){if(e.asset&&e.asset!==c.version)continue;const d=document.createElement('div');d.className='item';d.textContent=e.kind+' · '+e.actor+' · '+e.reason;el('log').append(d)}
+}
+el('back').onclick=()=>{step--;selected=undefined;line=step?'2b':'1a';render()};el('next').onclick=()=>{step=(step+1)%frames.length;line=step?'2b':'1a';selected=undefined;render()};render();
+</script></html>

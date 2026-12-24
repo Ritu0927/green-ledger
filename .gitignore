@@ -1,0 +1,62 @@
+node_modules/
+dist/
+.vercel/
+.DS_Store
+.idea/
+.venv/
+*.log
+.env
+.env.*
+!.env.example
+.tmpql/
+__pycache__/
+
+coverage/
+playwright-report/
+test-results/
+
+# Local public reference PDFs and isolated Python environment
+/data/reference/
+/research/.venv/
+
+# Regenerable synthetic corpus and Python tooling
+/data/synthetic/
+.pytest_cache/
+.ruff_cache/
+
+# Blind inputs, immutable extraction runs and local evaluation outputs
+/data/native-v1/
+
+# OCR runtime and blind benchmark builds
+/data/ocr-v1/
+/document_intelligence/.ocr/
+
+# Local evidence snapshots and private development reports
+/data/reconciliation/
+
+# Private development cluster, synthetic uploads and test outputs
+/backend/.local/
+/backend/.coverage*
+
+# Separate production build for simulated browser regression tests
+/dist-demo/
+
+# One-time evaluation custody, predictions and scoring intermediates
+/data/independent-v1/
+
+# Local secrets, database files and downloaded inference artifacts
+*.pem
+*.key
+*.p12
+*.db
+*.sqlite*
+*.dump
+*.onnx
+*.gguf
+*.safetensors
+*.traineddata
+*.pt
+*.pth
+*.tar
+*.tar.gz
+*.tar.bz2

@@ -1,0 +1,404 @@
+{
+  "$defs": {
+    "Accepted": {
+      "additionalProperties": false,
+      "properties": {
+        "cents": {
+          "title": "Cents",
+          "type": "integer"
+        },
+        "decision_index": {
+          "title": "Decision Index",
+          "type": "integer"
+        },
+        "field_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Field Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "field_id",
+        "decision_index",
+        "cents"
+      ],
+      "title": "Accepted",
+      "type": "object"
+    },
+    "Client": {
+      "additionalProperties": false,
+      "properties": {
+        "identifier": {
+          "pattern": "^TEST-P-[A-F0-9]{10}$",
+          "title": "Identifier",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "synthetic_client_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Synthetic Client Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "synthetic_client_id",
+        "name",
+        "identifier"
+      ],
+      "title": "Client",
+      "type": "object"
+    },
+    "Contribution": {
+      "additionalProperties": false,
+      "properties": {
+        "cents": {
+          "title": "Cents",
+          "type": "integer"
+        },
+        "field_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Field Id",
+          "type": "string"
+        },
+        "line": {
+          "enum": [
+            "1a",
+            "2b"
+          ],
+          "title": "Line",
+          "type": "string"
+        },
+        "source_document_version_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Source Document Version Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "field_id",
+        "source_document_version_id",
+        "line",
+        "cents"
+      ],
+      "title": "Contribution",
+      "type": "object"
+    },
+    "ExceptionCase": {
+      "additionalProperties": false,
+      "properties": {
+        "affected_versions": {
+          "items": {
+            "pattern": "^[a-f0-9]{24}$",
+            "type": "string"
+          },
+          "title": "Affected Versions",
+          "type": "array"
+        },
+        "behavior": {
+          "title": "Behavior",
+          "type": "string"
+        },
+        "category": {
+          "title": "Category",
+          "type": "string"
+        },
+        "evidence": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "integer"
+              }
+            ]
+          },
+          "title": "Evidence",
+          "type": "object"
+        },
+        "example_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Example Id",
+          "type": "string"
+        },
+        "human_required": {
+          "title": "Human Required",
+          "type": "boolean"
+        },
+        "origin": {
+          "title": "Origin",
+          "type": "string"
+        },
+        "resolution": {
+          "title": "Resolution",
+          "type": "string"
+        },
+        "rule_id": {
+          "pattern": "^X[0-9]{2}$",
+          "title": "Rule Id",
+          "type": "string"
+        },
+        "severity": {
+          "enum": [
+            "C",
+            "H",
+            "M"
+          ],
+          "title": "Severity",
+          "type": "string"
+        }
+      },
+      "required": [
+        "example_id",
+        "rule_id",
+        "category",
+        "origin",
+        "evidence",
+        "severity",
+        "behavior",
+        "resolution",
+        "human_required",
+        "affected_versions"
+      ],
+      "title": "ExceptionCase",
+      "type": "object"
+    },
+    "Issuer": {
+      "additionalProperties": false,
+      "properties": {
+        "identifier": {
+          "pattern": "^TEST-I-[A-F0-9]{10}$",
+          "title": "Identifier",
+          "type": "string"
+        },
+        "issuer_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Issuer Id",
+          "type": "string"
+        },
+        "issuer_name": {
+          "title": "Issuer Name",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "employer",
+            "institution"
+          ],
+          "title": "Role",
+          "type": "string"
+        }
+      },
+      "required": [
+        "issuer_id",
+        "issuer_name",
+        "role",
+        "identifier"
+      ],
+      "title": "Issuer",
+      "type": "object"
+    },
+    "Observation": {
+      "additionalProperties": false,
+      "properties": {
+        "cents": {
+          "title": "Cents",
+          "type": "integer"
+        },
+        "field_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Field Id",
+          "type": "string"
+        },
+        "observation_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Observation Id",
+          "type": "string"
+        },
+        "origin": {
+          "const": "simulated",
+          "default": "simulated",
+          "title": "Origin",
+          "type": "string"
+        },
+        "run": {
+          "title": "Run",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "observation_id",
+        "field_id",
+        "run",
+        "cents"
+      ],
+      "title": "Observation",
+      "type": "object"
+    },
+    "Result": {
+      "additionalProperties": false,
+      "properties": {
+        "cents": {
+          "title": "Cents",
+          "type": "integer"
+        },
+        "contributions": {
+          "items": {
+            "$ref": "#/$defs/Contribution"
+          },
+          "title": "Contributions",
+          "type": "array"
+        },
+        "line": {
+          "enum": [
+            "1a",
+            "2b"
+          ],
+          "title": "Line",
+          "type": "string"
+        },
+        "rounded_dollars": {
+          "title": "Rounded Dollars",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "line",
+        "cents",
+        "rounded_dollars",
+        "contributions"
+      ],
+      "title": "Result",
+      "type": "object"
+    },
+    "Review": {
+      "additionalProperties": false,
+      "properties": {
+        "decision": {
+          "enum": [
+            "correct",
+            "retain"
+          ],
+          "title": "Decision",
+          "type": "string"
+        },
+        "observation_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Observation Id",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "reviewer": {
+          "title": "Reviewer",
+          "type": "string"
+        }
+      },
+      "required": [
+        "observation_id",
+        "reason",
+        "reviewer",
+        "decision"
+      ],
+      "title": "Review",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "accepted": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Accepted"
+      },
+      "title": "Accepted",
+      "type": "array"
+    },
+    "asset_ids": {
+      "default": [],
+      "items": {
+        "pattern": "^[a-f0-9]{24}$",
+        "type": "string"
+      },
+      "title": "Asset Ids",
+      "type": "array"
+    },
+    "client": {
+      "$ref": "#/$defs/Client"
+    },
+    "decisions": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Review"
+      },
+      "title": "Decisions",
+      "type": "array"
+    },
+    "engagement_id": {
+      "pattern": "^[a-f0-9]{24}$",
+      "title": "Engagement Id",
+      "type": "string"
+    },
+    "exceptions": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/ExceptionCase"
+      },
+      "title": "Exceptions",
+      "type": "array"
+    },
+    "expected": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Result"
+      },
+      "title": "Expected",
+      "type": "array"
+    },
+    "issuers": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Issuer"
+      },
+      "title": "Issuers",
+      "type": "array"
+    },
+    "observations": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Observation"
+      },
+      "title": "Observations",
+      "type": "array"
+    },
+    "split": {
+      "enum": [
+        "train",
+        "dev",
+        "heldout",
+        "demo",
+        "sample"
+      ],
+      "title": "Split",
+      "type": "string"
+    },
+    "tax_year": {
+      "const": 2025,
+      "default": 2025,
+      "title": "Tax Year",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "engagement_id",
+    "client",
+    "split"
+  ],
+  "title": "Engagement",
+  "type": "object"
+}

@@ -1,0 +1,546 @@
+{
+  "$defs": {
+    "Candidate": {
+      "additionalProperties": false,
+      "properties": {
+        "box": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Box",
+          "type": "array"
+        },
+        "raw": {
+          "title": "Raw",
+          "type": "string"
+        },
+        "relation": {
+          "title": "Relation",
+          "type": "string"
+        },
+        "score": {
+          "title": "Score",
+          "type": "number"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        }
+      },
+      "required": [
+        "raw",
+        "value",
+        "box",
+        "score",
+        "relation"
+      ],
+      "title": "Candidate",
+      "type": "object"
+    },
+    "Observation": {
+      "additionalProperties": false,
+      "properties": {
+        "alternative_candidates": {
+          "items": {
+            "$ref": "#/$defs/Candidate"
+          },
+          "title": "Alternative Candidates",
+          "type": "array"
+        },
+        "bounding_box": {
+          "anyOf": [
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Bounding Box"
+        },
+        "candidate_score": {
+          "title": "Candidate Score",
+          "type": "number"
+        },
+        "canonical_field_name": {
+          "title": "Canonical Field Name",
+          "type": "string"
+        },
+        "coordinate_system": {
+          "const": "pdf_points_top_left_xyxy",
+          "default": "pdf_points_top_left_xyxy",
+          "title": "Coordinate System",
+          "type": "string"
+        },
+        "data_type": {
+          "title": "Data Type",
+          "type": "string"
+        },
+        "detected_box_number": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Detected Box Number"
+        },
+        "detected_label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Detected Label"
+        },
+        "document_content_hash": {
+          "title": "Document Content Hash",
+          "type": "string"
+        },
+        "extraction_method": {
+          "title": "Extraction Method",
+          "type": "string"
+        },
+        "extraction_run_id": {
+          "title": "Extraction Run Id",
+          "type": "string"
+        },
+        "extraction_status": {
+          "enum": [
+            "EXTRACTED",
+            "NEEDS_REVIEW",
+            "MISSING",
+            "EMPTY",
+            "INVALID",
+            "AMBIGUOUS",
+            "UNREADABLE",
+            "UNSUPPORTED"
+          ],
+          "title": "Extraction Status",
+          "type": "string"
+        },
+        "label_box": {
+          "anyOf": [
+            {
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ],
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Label Box"
+        },
+        "normalized_value": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Normalized Value"
+        },
+        "observation_id": {
+          "title": "Observation Id",
+          "type": "string"
+        },
+        "occurrence": {
+          "title": "Occurrence",
+          "type": "integer"
+        },
+        "page_number": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Page Number"
+        },
+        "predicted_document_type": {
+          "title": "Predicted Document Type",
+          "type": "string"
+        },
+        "provider_name": {
+          "title": "Provider Name",
+          "type": "string"
+        },
+        "provider_version": {
+          "title": "Provider Version",
+          "type": "string"
+        },
+        "raw_value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Raw Value"
+        },
+        "review_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Review Reason"
+        },
+        "review_required": {
+          "title": "Review Required",
+          "type": "boolean"
+        },
+        "source_text": {
+          "title": "Source Text",
+          "type": "string"
+        },
+        "validation_flags": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Validation Flags",
+          "type": "array"
+        }
+      },
+      "required": [
+        "observation_id",
+        "extraction_run_id",
+        "document_content_hash",
+        "provider_name",
+        "provider_version",
+        "predicted_document_type",
+        "canonical_field_name",
+        "occurrence",
+        "detected_label",
+        "detected_box_number",
+        "label_box",
+        "raw_value",
+        "normalized_value",
+        "data_type",
+        "page_number",
+        "bounding_box",
+        "source_text",
+        "extraction_method",
+        "candidate_score",
+        "alternative_candidates",
+        "extraction_status",
+        "validation_flags",
+        "review_required",
+        "review_reason"
+      ],
+      "title": "Observation",
+      "type": "object"
+    },
+    "Page": {
+      "additionalProperties": false,
+      "properties": {
+        "density": {
+          "title": "Density",
+          "type": "number"
+        },
+        "height": {
+          "title": "Height",
+          "type": "number"
+        },
+        "images": {
+          "title": "Images",
+          "type": "boolean"
+        },
+        "mixed": {
+          "title": "Mixed",
+          "type": "boolean"
+        },
+        "native": {
+          "title": "Native",
+          "type": "boolean"
+        },
+        "number": {
+          "title": "Number",
+          "type": "integer"
+        },
+        "positioned": {
+          "title": "Positioned",
+          "type": "boolean"
+        },
+        "quality": {
+          "title": "Quality",
+          "type": "number"
+        },
+        "rotation": {
+          "title": "Rotation",
+          "type": "integer"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "width": {
+          "title": "Width",
+          "type": "number"
+        },
+        "word_count": {
+          "title": "Word Count",
+          "type": "integer"
+        },
+        "words": {
+          "items": {
+            "$ref": "#/$defs/Token"
+          },
+          "title": "Words",
+          "type": "array"
+        }
+      },
+      "required": [
+        "number",
+        "width",
+        "height",
+        "rotation",
+        "native",
+        "images",
+        "word_count",
+        "density",
+        "quality",
+        "positioned",
+        "mixed",
+        "text",
+        "words"
+      ],
+      "title": "Page",
+      "type": "object"
+    },
+    "Token": {
+      "additionalProperties": false,
+      "properties": {
+        "block": {
+          "title": "Block",
+          "type": "integer"
+        },
+        "box": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Box",
+          "type": "array"
+        },
+        "line": {
+          "title": "Line",
+          "type": "integer"
+        },
+        "order": {
+          "title": "Order",
+          "type": "integer"
+        },
+        "size": {
+          "title": "Size",
+          "type": "number"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "box",
+        "size",
+        "line",
+        "block",
+        "order"
+      ],
+      "title": "Token",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "conflicting": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Conflicting",
+      "type": "array"
+    },
+    "document_content_hash": {
+      "title": "Document Content Hash",
+      "type": "string"
+    },
+    "extraction_run_id": {
+      "title": "Extraction Run Id",
+      "type": "string"
+    },
+    "matched": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Matched",
+      "type": "array"
+    },
+    "observations": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Observation"
+      },
+      "title": "Observations",
+      "type": "array"
+    },
+    "pages": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Page"
+      },
+      "title": "Pages",
+      "type": "array"
+    },
+    "predicted_document_type": {
+      "default": "Insufficient",
+      "enum": [
+        "W-2",
+        "1099-INT",
+        "Unsupported",
+        "Ambiguous",
+        "Insufficient"
+      ],
+      "title": "Predicted Document Type",
+      "type": "string"
+    },
+    "processing_status": {
+      "enum": [
+        "READY_NATIVE",
+        "OCR_REQUIRED",
+        "MIXED_CONTENT",
+        "UNSUPPORTED_DOCUMENT",
+        "INVALID_PDF",
+        "ENCRYPTED_PDF",
+        "INSUFFICIENT_EVIDENCE",
+        "PROCESSING_ERROR"
+      ],
+      "title": "Processing Status",
+      "type": "string"
+    },
+    "provider_name": {
+      "title": "Provider Name",
+      "type": "string"
+    },
+    "provider_version": {
+      "title": "Provider Version",
+      "type": "string"
+    },
+    "reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reason"
+    },
+    "review_required": {
+      "default": true,
+      "title": "Review Required",
+      "type": "boolean"
+    },
+    "score": {
+      "default": 0,
+      "title": "Score",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "extraction_run_id",
+    "document_content_hash",
+    "provider_name",
+    "provider_version",
+    "processing_status"
+  ],
+  "title": "Result",
+  "type": "object"
+}

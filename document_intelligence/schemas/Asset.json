@@ -1,0 +1,458 @@
+{
+  "$defs": {
+    "Contribution": {
+      "additionalProperties": false,
+      "properties": {
+        "cents": {
+          "title": "Cents",
+          "type": "integer"
+        },
+        "field_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Field Id",
+          "type": "string"
+        },
+        "line": {
+          "enum": [
+            "1a",
+            "2b"
+          ],
+          "title": "Line",
+          "type": "string"
+        },
+        "source_document_version_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Source Document Version Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "field_id",
+        "source_document_version_id",
+        "line",
+        "cents"
+      ],
+      "title": "Contribution",
+      "type": "object"
+    },
+    "GroundTruth": {
+      "additionalProperties": false,
+      "properties": {
+        "bounding_box": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Bounding Box",
+          "type": "array"
+        },
+        "box_number": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Box Number"
+        },
+        "canonical_field_name": {
+          "title": "Canonical Field Name",
+          "type": "string"
+        },
+        "coordinate_system": {
+          "const": "pdf_points_top_left_xyxy",
+          "default": "pdf_points_top_left_xyxy",
+          "title": "Coordinate System",
+          "type": "string"
+        },
+        "data_type": {
+          "enum": [
+            "text",
+            "cents",
+            "year"
+          ],
+          "title": "Data Type",
+          "type": "string"
+        },
+        "expected_validation_status": {
+          "enum": [
+            "present",
+            "blank",
+            "review"
+          ],
+          "title": "Expected Validation Status",
+          "type": "string"
+        },
+        "field_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Field Id",
+          "type": "string"
+        },
+        "normalized_value": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Normalized Value"
+        },
+        "occurrence": {
+          "minimum": 0,
+          "title": "Occurrence",
+          "type": "integer"
+        },
+        "official_field_label": {
+          "title": "Official Field Label",
+          "type": "string"
+        },
+        "page_number": {
+          "const": 1,
+          "default": 1,
+          "title": "Page Number",
+          "type": "integer"
+        },
+        "raw_display_value": {
+          "title": "Raw Display Value",
+          "type": "string"
+        },
+        "source_document_version_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Source Document Version Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "field_id",
+        "canonical_field_name",
+        "official_field_label",
+        "box_number",
+        "occurrence",
+        "raw_display_value",
+        "normalized_value",
+        "data_type",
+        "bounding_box",
+        "source_document_version_id",
+        "expected_validation_status"
+      ],
+      "title": "GroundTruth",
+      "type": "object"
+    },
+    "Page": {
+      "additionalProperties": false,
+      "properties": {
+        "height": {
+          "const": 792,
+          "default": 792,
+          "title": "Height",
+          "type": "integer"
+        },
+        "page_number": {
+          "const": 1,
+          "default": 1,
+          "title": "Page Number",
+          "type": "integer"
+        },
+        "width": {
+          "const": 612,
+          "default": 612,
+          "title": "Width",
+          "type": "integer"
+        }
+      },
+      "title": "Page",
+      "type": "object"
+    },
+    "Relationship": {
+      "additionalProperties": false,
+      "properties": {
+        "relation": {
+          "enum": [
+            "duplicate",
+            "supersedes",
+            "conflicts",
+            "scan"
+          ],
+          "title": "Relation",
+          "type": "string"
+        },
+        "target_version_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Target Version Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "relation",
+        "target_version_id"
+      ],
+      "title": "Relationship",
+      "type": "object"
+    },
+    "Transformation": {
+      "additionalProperties": false,
+      "properties": {
+        "angle": {
+          "title": "Angle",
+          "type": "number"
+        },
+        "dpi": {
+          "title": "Dpi",
+          "type": "integer"
+        },
+        "factor": {
+          "title": "Factor",
+          "type": "number"
+        },
+        "method": {
+          "enum": [
+            "scan",
+            "low_resolution",
+            "rotate",
+            "blur",
+            "brightness",
+            "contrast",
+            "compression",
+            "grayscale",
+            "noise"
+          ],
+          "title": "Method",
+          "type": "string"
+        },
+        "noise_seed": {
+          "title": "Noise Seed",
+          "type": "integer"
+        },
+        "quality": {
+          "title": "Quality",
+          "type": "integer"
+        },
+        "source_asset_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "title": "Source Asset Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_asset_id",
+        "method",
+        "dpi",
+        "angle",
+        "quality",
+        "factor",
+        "noise_seed"
+      ],
+      "title": "Transformation",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "asset_id": {
+      "pattern": "^[a-f0-9]{24}$",
+      "title": "Asset Id",
+      "type": "string"
+    },
+    "contribution": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Contribution"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "dataset_version": {
+      "const": "v1",
+      "default": "v1",
+      "title": "Dataset Version",
+      "type": "string"
+    },
+    "document_id": {
+      "pattern": "^[a-f0-9]{24}$",
+      "title": "Document Id",
+      "type": "string"
+    },
+    "document_status": {
+      "enum": [
+        "active",
+        "duplicate",
+        "superseded",
+        "wrong_year",
+        "identity",
+        "joint",
+        "conflict"
+      ],
+      "title": "Document Status",
+      "type": "string"
+    },
+    "document_type": {
+      "enum": [
+        "W-2",
+        "1099-INT"
+      ],
+      "title": "Document Type",
+      "type": "string"
+    },
+    "document_version_id": {
+      "pattern": "^[a-f0-9]{24}$",
+      "title": "Document Version Id",
+      "type": "string"
+    },
+    "duplicate_of_document_id": {
+      "anyOf": [
+        {
+          "pattern": "^[a-f0-9]{24}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Duplicate Of Document Id"
+    },
+    "engagement_id": {
+      "pattern": "^[a-f0-9]{24}$",
+      "title": "Engagement Id",
+      "type": "string"
+    },
+    "exception_ids": {
+      "default": [],
+      "items": {
+        "pattern": "^[a-f0-9]{24}$",
+        "type": "string"
+      },
+      "title": "Exception Ids",
+      "type": "array"
+    },
+    "expected_inclusion": {
+      "title": "Expected Inclusion",
+      "type": "boolean"
+    },
+    "fields": {
+      "items": {
+        "$ref": "#/$defs/GroundTruth"
+      },
+      "title": "Fields",
+      "type": "array"
+    },
+    "file_hash": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "File Hash",
+      "type": "string"
+    },
+    "generation_seed": {
+      "title": "Generation Seed",
+      "type": "integer"
+    },
+    "issuer_id": {
+      "pattern": "^[a-f0-9]{24}$",
+      "title": "Issuer Id",
+      "type": "string"
+    },
+    "issuer_name": {
+      "title": "Issuer Name",
+      "type": "string"
+    },
+    "page": {
+      "$ref": "#/$defs/Page",
+      "default": {
+        "height": 792,
+        "page_number": 1,
+        "width": 612
+      }
+    },
+    "page_count": {
+      "const": 1,
+      "default": 1,
+      "title": "Page Count",
+      "type": "integer"
+    },
+    "relationships": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Relationship"
+      },
+      "title": "Relationships",
+      "type": "array"
+    },
+    "supersedes_document_version_id": {
+      "anyOf": [
+        {
+          "pattern": "^[a-f0-9]{24}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Supersedes Document Version Id"
+    },
+    "synthetic_client_id": {
+      "pattern": "^[a-f0-9]{24}$",
+      "title": "Synthetic Client Id",
+      "type": "string"
+    },
+    "tax_year": {
+      "title": "Tax Year",
+      "type": "integer"
+    },
+    "template_id": {
+      "title": "Template Id",
+      "type": "string"
+    },
+    "transformation": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Transformation"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "required": [
+    "document_id",
+    "document_type",
+    "engagement_id",
+    "synthetic_client_id",
+    "tax_year",
+    "issuer_id",
+    "issuer_name",
+    "document_version_id",
+    "document_status",
+    "asset_id",
+    "template_id",
+    "generation_seed",
+    "file_hash",
+    "fields",
+    "expected_inclusion",
+    "contribution"
+  ],
+  "title": "Asset",
+  "type": "object"
+}

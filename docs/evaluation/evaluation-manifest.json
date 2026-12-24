@@ -1,0 +1,544 @@
+{
+  "dependencies": {
+    "backend/.venv": [
+      {
+        "name": "alembic",
+        "version": "1.20.1"
+      },
+      {
+        "name": "annotated-doc",
+        "version": "0.0.7"
+      },
+      {
+        "name": "annotated-types",
+        "version": "0.8.0"
+      },
+      {
+        "name": "anyio",
+        "version": "4.16.0"
+      },
+      {
+        "name": "argon2-cffi",
+        "version": "25.1.0"
+      },
+      {
+        "name": "argon2-cffi-bindings",
+        "version": "26.2.0"
+      },
+      {
+        "name": "certifi",
+        "version": "2026.11.20"
+      },
+      {
+        "name": "cffi",
+        "version": "2.1.1"
+      },
+      {
+        "name": "charset-normalizer",
+        "version": "3.5.3"
+      },
+      {
+        "name": "click",
+        "version": "8.5.1"
+      },
+      {
+        "name": "coverage",
+        "version": "7.18.0"
+      },
+      {
+        "name": "distro",
+        "version": "1.9.0"
+      },
+      {
+        "name": "fastapi",
+        "version": "0.168.4"
+      },
+      {
+        "name": "h11",
+        "version": "0.16.0"
+      },
+      {
+        "name": "httpcore",
+        "version": "1.0.9"
+      },
+      {
+        "name": "httpcore2",
+        "version": "2.18.2"
+      },
+      {
+        "name": "httpx",
+        "version": "0.29.0"
+      },
+      {
+        "name": "httpx2",
+        "version": "2.18.2"
+      },
+      {
+        "name": "idna",
+        "version": "3.22"
+      },
+      {
+        "name": "iniconfig",
+        "version": "2.3.1"
+      },
+      {
+        "name": "jsonpatch",
+        "version": "1.49"
+      },
+      {
+        "name": "jsonpointer",
+        "version": "3.13"
+      },
+      {
+        "name": "langchain-core",
+        "version": "1.9.6"
+      },
+      {
+        "name": "langchain-protocol",
+        "version": "0.0.22"
+      },
+      {
+        "name": "langgraph",
+        "version": "1.3.6"
+      },
+      {
+        "name": "langgraph-checkpoint",
+        "version": "4.4.2"
+      },
+      {
+        "name": "langgraph-prebuilt",
+        "version": "1.2.0"
+      },
+      {
+        "name": "langgraph-sdk",
+        "version": "0.4.17"
+      },
+      {
+        "name": "langsmith",
+        "version": "0.18.2"
+      },
+      {
+        "name": "Mako",
+        "version": "1.4.3"
+      },
+      {
+        "name": "MarkupSafe",
+        "version": "3.0.4"
+      },
+      {
+        "name": "meteorjson",
+        "version": "3.13.0"
+      },
+      {
+        "name": "opentelemetry-api",
+        "version": "1.46.2"
+      },
+      {
+        "name": "ormsgpack",
+        "version": "1.13.1"
+      },
+      {
+        "name": "packaging",
+        "version": "26.4"
+      },
+      {
+        "name": "pillow",
+        "version": "13.0.0"
+      },
+      {
+        "name": "pip",
+        "version": "25.1.1"
+      },
+      {
+        "name": "pluggy",
+        "version": "1.7.0"
+      },
+      {
+        "name": "psycopg",
+        "version": "3.3.10"
+      },
+      {
+        "name": "psycopg-binary",
+        "version": "3.3.10"
+      },
+      {
+        "name": "pycparser",
+        "version": "3.12"
+      },
+      {
+        "name": "pydantic",
+        "version": "2.14.4"
+      },
+      {
+        "name": "pydantic_core",
+        "version": "2.50.5"
+      },
+      {
+        "name": "Pygments",
+        "version": "2.21.1"
+      },
+      {
+        "name": "pypdfium2",
+        "version": "5.16.0"
+      },
+      {
+        "name": "pytest",
+        "version": "9.2.0"
+      },
+      {
+        "name": "python-multipart",
+        "version": "0.0.37"
+      },
+      {
+        "name": "PyYAML",
+        "version": "6.0.5"
+      },
+      {
+        "name": "requests",
+        "version": "2.34.2"
+      },
+      {
+        "name": "requests-toolbelt",
+        "version": "1.0.0"
+      },
+      {
+        "name": "sniffio",
+        "version": "1.3.1"
+      },
+      {
+        "name": "SQLAlchemy",
+        "version": "2.0.59"
+      },
+      {
+        "name": "starlette",
+        "version": "1.11.2"
+      },
+      {
+        "name": "tenacity",
+        "version": "9.2.1"
+      },
+      {
+        "name": "truststore",
+        "version": "0.10.5"
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0"
+      },
+      {
+        "name": "typing-inspection",
+        "version": "0.4.5"
+      },
+      {
+        "name": "urllib3",
+        "version": "2.8.1"
+      },
+      {
+        "name": "uuid_utils",
+        "version": "1.3.0"
+      },
+      {
+        "name": "uvicorn",
+        "version": "0.58.0"
+      },
+      {
+        "name": "websockets",
+        "version": "17.4"
+      },
+      {
+        "name": "xxhash",
+        "version": "4.1.0"
+      },
+      {
+        "name": "zstandard",
+        "version": "0.26.0"
+      }
+    ],
+    "document_intelligence/.ocr": [
+      {
+        "name": "annotated-types",
+        "version": "0.8.0"
+      },
+      {
+        "name": "anyio",
+        "version": "4.16.0"
+      },
+      {
+        "name": "certifi",
+        "version": "2026.11.20"
+      },
+      {
+        "name": "charset-normalizer",
+        "version": "3.5.3"
+      },
+      {
+        "name": "coverage",
+        "version": "7.18.0"
+      },
+      {
+        "name": "flatbuffers",
+        "version": "26.12.11"
+      },
+      {
+        "name": "h11",
+        "version": "0.16.0"
+      },
+      {
+        "name": "httpcore",
+        "version": "1.0.9"
+      },
+      {
+        "name": "httpx",
+        "version": "0.29.0"
+      },
+      {
+        "name": "idna",
+        "version": "3.22"
+      },
+      {
+        "name": "iniconfig",
+        "version": "2.3.1"
+      },
+      {
+        "name": "networkx",
+        "version": "3.7"
+      },
+      {
+        "name": "numpy",
+        "version": "2.5.5"
+      },
+      {
+        "name": "onnxruntime",
+        "version": "1.32.0"
+      },
+      {
+        "name": "opencv-python",
+        "version": "5.1.0.95"
+      },
+      {
+        "name": "opencv-python-headless",
+        "version": "5.1.0.95"
+      },
+      {
+        "name": "opt-einsum",
+        "version": "3.3.0"
+      },
+      {
+        "name": "packaging",
+        "version": "26.4"
+      },
+      {
+        "name": "paddlepaddle",
+        "version": "3.3.1"
+      },
+      {
+        "name": "pillow",
+        "version": "13.0.0"
+      },
+      {
+        "name": "pip",
+        "version": "26.3.1"
+      },
+      {
+        "name": "pluggy",
+        "version": "1.7.0"
+      },
+      {
+        "name": "protobuf",
+        "version": "7.37.1"
+      },
+      {
+        "name": "pyclipper",
+        "version": "1.4.0"
+      },
+      {
+        "name": "pydantic",
+        "version": "2.14.4"
+      },
+      {
+        "name": "pydantic_core",
+        "version": "2.50.5"
+      },
+      {
+        "name": "Pygments",
+        "version": "2.21.1"
+      },
+      {
+        "name": "pypdfium2",
+        "version": "5.16.0"
+      },
+      {
+        "name": "pytest",
+        "version": "9.2.0"
+      },
+      {
+        "name": "PyYAML",
+        "version": "6.0.5"
+      },
+      {
+        "name": "RapidFuzz",
+        "version": "4.0.1"
+      },
+      {
+        "name": "rapidocr-onnxruntime",
+        "version": "1.2.3"
+      },
+      {
+        "name": "reportlab",
+        "version": "5.2.0"
+      },
+      {
+        "name": "safetensors",
+        "version": "0.8.0"
+      },
+      {
+        "name": "setuptools",
+        "version": "84.2.1"
+      },
+      {
+        "name": "shapely",
+        "version": "2.2.0"
+      },
+      {
+        "name": "six",
+        "version": "1.17.0"
+      },
+      {
+        "name": "tesserocr",
+        "version": "2.13.0"
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0"
+      },
+      {
+        "name": "typing-inspection",
+        "version": "0.4.5"
+      }
+    ]
+  },
+  "model": {
+    "details": {
+      "families": [
+        "qwen2"
+      ],
+      "family": "qwen2",
+      "format": "gguf",
+      "parameter_size": "1.5B",
+      "parent_model": "",
+      "quantization_level": "Q4_K_M"
+    },
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "model": "qwen2.5:1.5b-instruct",
+    "modified_at": "2026-12-05T11:57:38.28162874-05:00",
+    "name": "qwen2.5:1.5b-instruct",
+    "size": 986061892
+  },
+  "ollama": {
+    "version": "0.15.6"
+  },
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "protocol": {
+    "copilot": "backend/app/copilot.py frozen plan and routing, temperature 0. Independent tenant, new natural prompts after freeze. Score raw intent, routed intent, tool, expected values, source links, refusal and authorization separately. Direct comparison subset same prompts and model.",
+    "corpus": "v1 heldout once; unseen nested; blind export before scoring",
+    "field": "benchmark.align exact normalized per occurrence. Populated recall, attempted precision. IoU among attempted populated fields. Missing classification counts as miss.",
+    "interval": "engagement cluster percentile 95%, 2000 draws seed 110",
+    "latency": "summed selected stage time without model load; concurrent batch; HTTP elapsed for Copilot",
+    "providers": [
+      "layout-column 1.1",
+      "PP-OCRv5 mobile ONNX revision 2, 200dpi, deskew iff absolute page skew >0.25 degrees",
+      "hybrid.merge native first; route/retry Tesseract basic 200dpi psm11 revision 2 then gated PP"
+    ],
+    "reconciliation": "hybrid predictions with custody scope and headers only. No identity, expected issuers, trial amounts or draft. Evaluate via reconciliation.evaluator against scenario labels.",
+    "review": "frozen provider flags via ocr_score.score, all aligned slots including empty warnings"
+  },
+  "python": "3.13.5",
+  "sha256": {
+    "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/api.py": "36e46f043b96fff2a6264b0a13739d1e90d5c6af80ada2cd86dc003f1650731f",
+    "backend/app/auth.py": "c647a5de022fd13a75b027b09932c705ea3eb58bdd5b1a6e6730b8bb24f84b30",
+    "backend/app/clarifications.py": "2f55d9fd933f637a6de9f8d6d8d221fe698cd30608b790083c9754f14be053a9",
+    "backend/app/config.py": "397f189e543ea168d95817d21fab0af84554868e746a81d6962e87573f33d0ed",
+    "backend/app/copilot.py": "16c3de1f60a2c3bca8faf7e0810bc8013fcfb95b2190a8c5a8c0ce0ea0dda7d8",
+    "backend/app/copilot_tools.py": "c1ecd68f5dc89f5cf835594799b028e835e4f766558edc3917bd9de6df59ece9",
+    "backend/app/db.py": "72d3efe48b55ebce254335726bd361718ff4efd48293803f3d0af0e5eb4f7cc8",
+    "backend/app/domain.py": "8351ed1e980e4fe6aff32e082db7bebe67bf158fde12c3b84391f13269f3d269",
+    "backend/app/intake.py": "6c8ac9390b6f4dc06cb7c6789824d7bbdade1adf8b55444ea3e0457de5354f8f",
+    "backend/app/main.py": "a4b5f140f176c22b9826c3ecd42b0dbccb53648c53fd1facc9c1a120ec9e87ff",
+    "backend/app/storage.py": "38ae8345d8a0261a3777816f36f62bb85fb9bb7b25d846d6bcc658ce6e1ae2a8",
+    "backend/app/tables.py": "90f5f9b1193740244cd13dd0404bbb7456c5b03c70edd4b34270666b058a466c",
+    "backend/app/worker.py": "0b6c4c4be50c2abe78c3730bcc07c6e24482b1d6483e4a6790c398a650362e34",
+    "backend/app/workspace.py": "cf8d8dd1cee06099c32e4f7466a4649ea9e7098d984d63eacf558368f8a164f5",
+    "backend/evaluate_copilot.py": "d8303a5810c9795bc05ed84675b1695cb00a3ff0718f7db28a604e55b7ef66b0",
+    "docs/copilot/results.json": "279e0e01b9dbdeee1c859eb0573d3e57438cf39719c5cb96cf1ad1664512b8fc",
+    "docs/document-intelligence/ocr-metrics.json": "8ef38a94b94282473234dc01da2bc0f17282f8ed379d1029ac70cf4fe24d9c90",
+    "document_intelligence/.ocr/models/ch_PP-OCRv5_det_mobile.onnx": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae",
+    "document_intelligence/.ocr/models/en_PP-OCRv5_rec_mobile.onnx": "c3461add59bb4323ecba96a492ab75e06dda42467c9e3d0c18db5d1d21924be8",
+    "document_intelligence/.ocr/models/eng.traineddata": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "document_intelligence/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "document_intelligence/__main__.py": "e2193483b2d6d2dd03acae78854f5e645ee1178535aba9c0d84a100f7f1ffb45",
+    "document_intelligence/benchmark.py": "d61b0c9a15ac8c2464351db52dda32d1f1f58843d62e8f6179d6fdd0f17e1808",
+    "document_intelligence/controls.py": "1f4c36c77533607d557acb6b08251192b4965d107050e81af52865a717ac5403",
+    "document_intelligence/evaluation.py": "ebce41177d91da115b35e3948c07b33ec59182fea24f0bc0e6240acb37007754",
+    "document_intelligence/explorer.py": "0b3ab62b7c1e491016b673a128da423526ad15d19bde6355dd0e4ed8a9da9303",
+    "document_intelligence/generate.py": "a0973d87ddc341d852cf1594aa7bf9cb90c8f9b160ba03c413eba5c6016afaf2",
+    "document_intelligence/hybrid.py": "c93d87785ce3479f1c56e237eac4024bf429ac064b9f296afea68d761789cee6",
+    "document_intelligence/models.py": "4e92490593def551431561057edcd80e6c2aecd438f6c324ede1ca01a6a78606",
+    "document_intelligence/native/__init__.py": "1f9aaf6f13d30a21393614001478caab3697438663c6b8d4b819abcf41c27c67",
+    "document_intelligence/native/contracts.py": "a7a58cca63abef12f1f90f1519f0dc8e029f5d08aab74a7b5f0933adf09f3dcc",
+    "document_intelligence/native/engine.py": "850cce9faf33b4e663fd11551ba340e89dc16799fdeb8cc28c671ebedc7188f3",
+    "document_intelligence/native/ingest.py": "5eb639b42d426621cd16d08a6a000c5f2a3e84219858c81415bb4042eb631dd7",
+    "document_intelligence/native/normalize.py": "90282f73544f23814c6484ae162dfa5b08997a66c203bcca66e329920d9e63a9",
+    "document_intelligence/native/specs.py": "2da63da8bc248a3108603c5f0209622f4fe77ae213bcbe6239c9fa7405a5b8a8",
+    "document_intelligence/native/worker.py": "c8b77d9b84010bfe25f00a925db41b2a9f7a892021445d29a2005fabc3c2693e",
+    "document_intelligence/native_cli.py": "b408e17a2b9be3d3caaae3706ddbb514c730342daf5baf3a11f7983d0eedd805",
+    "document_intelligence/ocr/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "document_intelligence/ocr/associate.py": "e197efe7bc125e4903f522ec2970dcaddb1babb82a9f2e67bb4f0c40dd56e9ad",
+    "document_intelligence/ocr/image_info.py": "59a3359011c00052a31c591db70e7f2f3824dc0bb2becaea454d877aa22894ba",
+    "document_intelligence/ocr/providers.py": "d2f6d1109439489e2433b638c10c084d6983e0d6c0eca7686acdfa1caf9d1cee",
+    "document_intelligence/ocr/refine.py": "2766cc49a3b2997561c28c48a3c04a2d999058acd78fe07069cfa1309fefdaf8",
+    "document_intelligence/ocr/vision.py": "4db8122f1372832817f1acf06f3967ec39335536649b688687b32a735cc25fde",
+    "document_intelligence/ocr/worker.py": "1dba6d244ea862d84dc509b834c7ebb16b4f85e6c61c095b0a140d34ca8cb95d",
+    "document_intelligence/ocr_audit.py": "3bfbe374d7df0b78cf343ebeaea26b73f1416aa0580bef381a3eb1a0c80cdc30",
+    "document_intelligence/ocr_campaign.py": "fd2776ec8853868d2471498bf40eac86b7d0c71bfb5b004ec134a017a4edccf4",
+    "document_intelligence/ocr_explorer.py": "a4b9a2a11c67953277a3bdd36aad5008604e8f12c588edbfb82a3f4b10eb0312",
+    "document_intelligence/ocr_gate.py": "cd50a660d65c6d84de8b04815f0dfb3a67892c1df162c7c0f36e0210e02953e9",
+    "document_intelligence/ocr_pilot.py": "6c48e296980bb84747efbde4f870fbc03fbf2c2161c3cf64b83e7731f03ba0d5",
+    "document_intelligence/ocr_predict.py": "509e1089bef80f33777cedfdaef4127a9114a58b84987a39dcb0206ca0c45d36",
+    "document_intelligence/ocr_quality.py": "418c7a00cc5ce64bf344c68b2cfa12b80f87e060bc168c5fea644275c06f0303",
+    "document_intelligence/ocr_report.py": "cc4f6297f303c82db3bd68ff6159577d5ac60b355b66e072631bfcef6698a2bb",
+    "document_intelligence/ocr_run.py": "df22ebccd17e520f5c705385268dd27f825f4cb716f6a8de54617247bbcc0a37",
+    "document_intelligence/ocr_score.py": "82c67c72315990c65ace4157f6ad1725c34a9c81044d8da3a4d31746a53e2f67",
+    "document_intelligence/reconciliation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "document_intelligence/reconciliation/__main__.py": "a5571a35899324b492df4ae8da23a707561fa012a56d0250fddbe9dff9ae03d0",
+    "document_intelligence/reconciliation/adapters.py": "73515c2270db95a68123ec98f8b53b5dea1f919ada94fa3bed84cc6fb2070069",
+    "document_intelligence/reconciliation/audit.py": "dac6201d21541dd141cf3dd9ecc161f9fedcb9ac7ac9a74192b9f6996e2189ee",
+    "document_intelligence/reconciliation/charts.py": "86fdd778ed2f99afafc1ed56c5f603614ef6d3b9ad672e3a1ee1f0c1395cb057",
+    "document_intelligence/reconciliation/demo.py": "864e878ea240c9a4ca7916ce530edc0f795a57e9b266f7c87f2b6f4e3851928f",
+    "document_intelligence/reconciliation/evaluator.py": "d3895965232403396a7003c5c21f1cb5a51df69395c328861c154c4538ced4b2",
+    "document_intelligence/reconciliation/explorer.py": "9f1cc5724d516c2c0f36cce88ac6a700d7e4ab60dd5d7d53366606120544d043",
+    "document_intelligence/reconciliation/finance.py": "6dfa289d827dce6898ee71553a39c6bd0c9459c85e9db2410836f400ee90e72e",
+    "document_intelligence/reconciliation/lineage.py": "7e4f6c354a9dd03c6cd19392378b1ea8b7b54b510d8c78e939bcd9824df0eaae",
+    "document_intelligence/reconciliation/models.py": "c90ca4f3df3d2ad77ff6be3ade9913f7fb88721346286a0ae7e96b00707ec62e",
+    "document_intelligence/reconciliation/policy_report.py": "cb2dce490bb3c9054f37a2f4f9cd8a888b6a6e41f7881cc29f45d357adfc6e3f",
+    "document_intelligence/reconciliation/review_policy.py": "e8560cf0dfdfa1edc0c3575911bd36975016cee1dc2f14f4357542beff670944",
+    "document_intelligence/reconciliation/service.py": "33e0401febaacd08fc84d0534e96f4c2f52b3101a6756273d62db7385237fde5",
+    "document_intelligence/reconciliation/versions.py": "49ace33f44c85e2017b3717c6d620493e01a511356e457ebb1adb8d25ae0915a",
+    "document_intelligence/render.py": "fbcaa29baeeca0644fd32e1764306032906da109639a95a1e70c5c1000f7f185",
+    "document_intelligence/report.py": "72c1e14dc7adabb68eca6af3bb179ca84c64abcac6070fc9a25a32789047a7d5",
+    "document_intelligence/review_runs.py": "2570e2d2bf157b1ed31521c1fa44abc274490dff2ece9c581469ecd052c19fc0",
+    "document_intelligence/run_native.py": "f88faa90137bdc14c8c9e0a49d2c6433d7b9426550d8c423719c286ed5bafdde",
+    "document_intelligence/setup_ocr.py": "8069cdb51345f8390e3f5f0ba663179ae239b7d0b9d55b5adf98d4725274e11d",
+    "document_intelligence/stress.py": "fe2a0822ae73ce3d1a736715643163d86c2d69265b5e6ec1437a02f2e4c427f3",
+    "document_intelligence/validate.py": "634f81f9496cb90783288b9afa8e2b78d00962e7feedc25392b35adbf6a4b1f5",
+    "independent/predict.py": "7040194853ad6fc7c4396cc3eeb4a56df0b6c6348822c178f5251e91695ab081",
+    "src/live/App.jsx": "6095601edea03cbecc2961e2da65a190e3f89fab4a7acadb43be7a7a477fb994",
+    "src/live/Copilot.jsx": "14233a0cdf9af3a178d537ebff06829b39923404a97390a8408c4c4be24222a3",
+    "src/live/Documents.jsx": "fbaefe0445e83111c52910bab685233476df220d5514a95ea526f08518475f39",
+    "src/live/Intake.jsx": "ad945d9841eab32841958e306890298bb119e520cee8eab456e3101b80838bc2",
+    "src/live/Workflow.jsx": "a97fe90a67c6289e1505da238d90fe20e613b988155bc3eece2f24175973c0e4",
+    "src/live/api.js": "a323a63190a54aa7b3f92b4f9d4e8f593e9aeb9ae5843a5878508325793242e0",
+    "src/live/state.jsx": "040fc6a94029c152a3e3fa4b60dea8adfba0986a065f8143d4e91ca569043f15"
+  },
+  "utc": "2026-12-23T21:04:07.096527+00:00"
+}

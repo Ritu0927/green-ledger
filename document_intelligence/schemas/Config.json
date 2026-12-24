@@ -1,0 +1,47 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "clients": {
+      "default": 175,
+      "maximum": 10000,
+      "minimum": 1,
+      "title": "Clients",
+      "type": "integer"
+    },
+    "interest": {
+      "default": 250,
+      "minimum": 0,
+      "title": "Interest",
+      "type": "integer"
+    },
+    "mode": {
+      "default": "full",
+      "enum": [
+        "full",
+        "avery",
+        "sample"
+      ],
+      "title": "Mode",
+      "type": "string"
+    },
+    "scans": {
+      "default": 45,
+      "minimum": 0,
+      "title": "Scans",
+      "type": "integer"
+    },
+    "seed": {
+      "default": 2025,
+      "title": "Seed",
+      "type": "integer"
+    },
+    "wages": {
+      "default": 250,
+      "minimum": 0,
+      "title": "Wages",
+      "type": "integer"
+    }
+  },
+  "title": "Config",
+  "type": "object"
+}

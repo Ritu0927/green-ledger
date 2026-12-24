@@ -1,0 +1,534 @@
+[
+  {
+    "asset_id": "4764837ff46cf6fc3dce7e68",
+    "contribution": {
+      "cents": 7460000,
+      "field_id": "c456c512136971e7e3cfc564",
+      "line": "1a",
+      "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+    },
+    "dataset_version": "v1",
+    "document_id": "ac51b6e66ea1eb3ae1024ce9",
+    "document_status": "active",
+    "document_type": "W-2",
+    "document_version_id": "cee3a2ec7d90668b1e74c689",
+    "duplicate_of_document_id": null,
+    "engagement_id": "f162483f7f15559ff8964bfa",
+    "exception_ids": [],
+    "expected_inclusion": true,
+    "fields": [
+      {
+        "bounding_box": [
+          45.0,
+          202.69142857142856,
+          169.811,
+          219.59142857142857
+        ],
+        "box_number": "c",
+        "canonical_field_name": "issuer_name",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "text",
+        "expected_validation_status": "present",
+        "field_id": "0584d4c5e042ac6232748947",
+        "normalized_value": "Cedar Works Test 00",
+        "occurrence": 0,
+        "official_field_label": "Employer's name",
+        "page_number": 1,
+        "raw_display_value": "Cedar Works Test 00",
+        "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+      },
+      {
+        "bounding_box": [
+          321.0,
+          202.69142857142856,
+          446.539,
+          219.59142857142857
+        ],
+        "box_number": "b",
+        "canonical_field_name": "issuer_id",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "text",
+        "expected_validation_status": "present",
+        "field_id": "317565b71bf14355e688a699",
+        "normalized_value": "TEST-I-EAC841F978",
+        "occurrence": 0,
+        "official_field_label": "Employer identification number",
+        "page_number": 1,
+        "raw_display_value": "TEST-I-EAC841F978",
+        "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+      },
+      {
+        "bounding_box": [
+          45.0,
+          283.2628571428571,
+          164.767,
+          300.1628571428571
+        ],
+        "box_number": "e",
+        "canonical_field_name": "recipient",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "text",
+        "expected_validation_status": "present",
+        "field_id": "e33d75563efe76cb350cc30b",
+        "normalized_value": "Sky Sample-F16248",
+        "occurrence": 0,
+        "official_field_label": "Employee's name",
+        "page_number": 1,
+        "raw_display_value": "Sky Sample-F16248",
+        "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+      },
+      {
+        "bounding_box": [
+          321.0,
+          283.2628571428571,
+          447.982,
+          300.1628571428571
+        ],
+        "box_number": "a",
+        "canonical_field_name": "recipient_id",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "text",
+        "expected_validation_status": "present",
+        "field_id": "bbbe5c50996eb192a2b31c89",
+        "normalized_value": "TEST-P-F162483F7F",
+        "occurrence": 0,
+        "official_field_label": "Employee's social security number",
+        "page_number": 1,
+        "raw_display_value": "TEST-P-F162483F7F",
+        "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+      },
+      {
+        "bounding_box": [
+          45.0,
+          363.83428571428567,
+          75.912,
+          380.73428571428565
+        ],
+        "box_number": null,
+        "canonical_field_name": "tax_year",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "year",
+        "expected_validation_status": "present",
+        "field_id": "f7fca1f4a83f30475858306a",
+        "normalized_value": 2025,
+        "occurrence": 0,
+        "official_field_label": "Calendar year",
+        "page_number": 1,
+        "raw_display_value": "2025",
+        "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+      },
+      {
+        "bounding_box": [
+          321.0,
+          363.83428571428567,
+          388.052,
+          380.73428571428565
+        ],
+        "box_number": "1",
+        "canonical_field_name": "wages",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "cents",
+        "expected_validation_status": "present",
+        "field_id": "c456c512136971e7e3cfc564",
+        "normalized_value": 7460000,
+        "occurrence": 0,
+        "official_field_label": "Wages, tips, other compensation",
+        "page_number": 1,
+        "raw_display_value": "$74,600.00",
+        "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+      },
+      {
+        "bounding_box": [
+          45.0,
+          444.4057142857143,
+          104.82400000000001,
+          461.30571428571426
+        ],
+        "box_number": "2",
+        "canonical_field_name": "federal",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "cents",
+        "expected_validation_status": "present",
+        "field_id": "353bc580592b153ab9b241a3",
+        "normalized_value": 163629,
+        "occurrence": 0,
+        "official_field_label": "Federal income tax withheld",
+        "page_number": 1,
+        "raw_display_value": "$1,636.29",
+        "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+      },
+      {
+        "bounding_box": [
+          321.0,
+          444.4057142857143,
+          388.052,
+          461.30571428571426
+        ],
+        "box_number": "3",
+        "canonical_field_name": "ss_wages",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "cents",
+        "expected_validation_status": "present",
+        "field_id": "7e7166635eb848e7c27f343e",
+        "normalized_value": 7460000,
+        "occurrence": 0,
+        "official_field_label": "Social security wages",
+        "page_number": 1,
+        "raw_display_value": "$74,600.00",
+        "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+      },
+      {
+        "bounding_box": [
+          45.0,
+          524.9771428571429,
+          104.82400000000001,
+          541.8771428571429
+        ],
+        "box_number": "4",
+        "canonical_field_name": "ss_tax",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "cents",
+        "expected_validation_status": "present",
+        "field_id": "78b49203cc95f2718d5d0ca2",
+        "normalized_value": 462520,
+        "occurrence": 0,
+        "official_field_label": "Social security tax withheld",
+        "page_number": 1,
+        "raw_display_value": "$4,625.20",
+        "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+      },
+      {
+        "bounding_box": [
+          321.0,
+          524.9771428571429,
+          388.052,
+          541.8771428571429
+        ],
+        "box_number": "5",
+        "canonical_field_name": "medicare_wages",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "cents",
+        "expected_validation_status": "present",
+        "field_id": "9ffa6fba2dc9a70f146a1c60",
+        "normalized_value": 7460000,
+        "occurrence": 0,
+        "official_field_label": "Medicare wages and tips",
+        "page_number": 1,
+        "raw_display_value": "$74,600.00",
+        "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+      },
+      {
+        "bounding_box": [
+          45.0,
+          605.5485714285714,
+          104.82400000000001,
+          622.4485714285714
+        ],
+        "box_number": "6",
+        "canonical_field_name": "medicare_tax",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "cents",
+        "expected_validation_status": "present",
+        "field_id": "8b1f6dd6e37e44c6ee77ccac",
+        "normalized_value": 108170,
+        "occurrence": 0,
+        "official_field_label": "Medicare tax withheld",
+        "page_number": 1,
+        "raw_display_value": "$1,081.70",
+        "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+      },
+      {
+        "bounding_box": [
+          321.0,
+          605.5485714285714,
+          341.772,
+          622.4485714285714
+        ],
+        "box_number": "12a",
+        "canonical_field_name": "code",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "text",
+        "expected_validation_status": "present",
+        "field_id": "c8e886ba3f8dc646baf83aba",
+        "normalized_value": "DD",
+        "occurrence": 0,
+        "official_field_label": "Code",
+        "page_number": 1,
+        "raw_display_value": "DD",
+        "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+      },
+      {
+        "bounding_box": [
+          45.0,
+          686.12,
+          93.982,
+          703.02
+        ],
+        "box_number": "12a",
+        "canonical_field_name": "code_amount",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "cents",
+        "expected_validation_status": "present",
+        "field_id": "bb52f56a4aee8773d01d94b9",
+        "normalized_value": 64100,
+        "occurrence": 0,
+        "official_field_label": "Amount",
+        "page_number": 1,
+        "raw_display_value": "$641.00",
+        "source_document_version_id": "cee3a2ec7d90668b1e74c689"
+      }
+    ],
+    "file_hash": "03eebec7de02d1838a09c73094ea0dc49ae4f926f0ec6d75fabee73b1200fdc9",
+    "generation_seed": 2025,
+    "issuer_id": "eac841f97889c9865d267af6",
+    "issuer_name": "Cedar Works Test 00",
+    "page": {
+      "height": 792,
+      "page_number": 1,
+      "width": 612
+    },
+    "page_count": 1,
+    "relationships": [],
+    "supersedes_document_version_id": null,
+    "synthetic_client_id": "4aa95980838b89bca98a7be0",
+    "tax_year": 2025,
+    "template_id": "W-2-0",
+    "transformation": null
+  },
+  {
+    "asset_id": "c833644170ff78a8acfd241b",
+    "contribution": {
+      "cents": 121738,
+      "field_id": "e6008929004d0b130be5816d",
+      "line": "2b",
+      "source_document_version_id": "deb65ef5c07a449f19e8a5a5"
+    },
+    "dataset_version": "v1",
+    "document_id": "8a7efd8c51978dfc8eeba07a",
+    "document_status": "active",
+    "document_type": "1099-INT",
+    "document_version_id": "deb65ef5c07a449f19e8a5a5",
+    "duplicate_of_document_id": null,
+    "engagement_id": "82ebbe378bf87ddcec794597",
+    "exception_ids": [],
+    "expected_inclusion": true,
+    "fields": [
+      {
+        "bounding_box": [
+          443.8795,
+          178.88,
+          555.0,
+          196.43
+        ],
+        "box_number": null,
+        "canonical_field_name": "issuer_name",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "text",
+        "expected_validation_status": "present",
+        "field_id": "ca3729962a364dee258c037d",
+        "normalized_value": "Cove Banks Test 01",
+        "occurrence": 0,
+        "official_field_label": "Payer's name",
+        "page_number": 1,
+        "raw_display_value": "Cove Banks Test 01",
+        "source_document_version_id": "deb65ef5c07a449f19e8a5a5"
+      },
+      {
+        "bounding_box": [
+          429.259,
+          227.88,
+          555.0,
+          245.43
+        ],
+        "box_number": null,
+        "canonical_field_name": "issuer_id",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "text",
+        "expected_validation_status": "present",
+        "field_id": "1f88effb1b67a0932aa26d21",
+        "normalized_value": "TEST-I-B75A06C53A",
+        "occurrence": 0,
+        "official_field_label": "Payer's TIN",
+        "page_number": 1,
+        "raw_display_value": "TEST-I-B75A06C53A",
+        "source_document_version_id": "deb65ef5c07a449f19e8a5a5"
+      },
+      {
+        "bounding_box": [
+          423.616,
+          276.88,
+          555.0,
+          294.43
+        ],
+        "box_number": null,
+        "canonical_field_name": "recipient",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "text",
+        "expected_validation_status": "present",
+        "field_id": "ffd7c2917b071ea79976f5bd",
+        "normalized_value": "Robin Sample-82EBBE",
+        "occurrence": 0,
+        "official_field_label": "Recipient's name",
+        "page_number": 1,
+        "raw_display_value": "Robin Sample-82EBBE",
+        "source_document_version_id": "deb65ef5c07a449f19e8a5a5"
+      },
+      {
+        "bounding_box": [
+          426.991,
+          325.88,
+          555.0,
+          343.43
+        ],
+        "box_number": null,
+        "canonical_field_name": "recipient_id",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "text",
+        "expected_validation_status": "present",
+        "field_id": "41aa5a63c953c9e8adc52b9d",
+        "normalized_value": "TEST-P-82EBBE378B",
+        "occurrence": 0,
+        "official_field_label": "Recipient's TIN",
+        "page_number": 1,
+        "raw_display_value": "TEST-P-82EBBE378B",
+        "source_document_version_id": "deb65ef5c07a449f19e8a5a5"
+      },
+      {
+        "bounding_box": [
+          526.0,
+          374.88,
+          555.0,
+          392.43
+        ],
+        "box_number": null,
+        "canonical_field_name": "tax_year",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "year",
+        "expected_validation_status": "present",
+        "field_id": "bfdccc8b07281668fd7024b0",
+        "normalized_value": 2025,
+        "occurrence": 0,
+        "official_field_label": "Calendar year",
+        "page_number": 1,
+        "raw_display_value": "2025",
+        "source_document_version_id": "deb65ef5c07a449f19e8a5a5"
+      },
+      {
+        "bounding_box": [
+          429.2725,
+          423.88,
+          555.0,
+          441.43
+        ],
+        "box_number": null,
+        "canonical_field_name": "account",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "text",
+        "expected_validation_status": "present",
+        "field_id": "04c48d0695c36f0bdc709fa2",
+        "normalized_value": "DEMO-XX-8A7EFD8",
+        "occurrence": 0,
+        "official_field_label": "Account number",
+        "page_number": 1,
+        "raw_display_value": "DEMO-XX-8A7EFD8",
+        "source_document_version_id": "deb65ef5c07a449f19e8a5a5"
+      },
+      {
+        "bounding_box": [
+          509.125,
+          472.88,
+          555.0,
+          490.43
+        ],
+        "box_number": "1",
+        "canonical_field_name": "interest",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "cents",
+        "expected_validation_status": "present",
+        "field_id": "e6008929004d0b130be5816d",
+        "normalized_value": 121738,
+        "occurrence": 0,
+        "official_field_label": "Interest income",
+        "page_number": 1,
+        "raw_display_value": "1217.38",
+        "source_document_version_id": "deb65ef5c07a449f19e8a5a5"
+      },
+      {
+        "bounding_box": [
+          306.0,
+          521.88,
+          554.0,
+          539.43
+        ],
+        "box_number": "2",
+        "canonical_field_name": "penalty",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "cents",
+        "expected_validation_status": "blank",
+        "field_id": "40c6eed130d09f4ed6fa3106",
+        "normalized_value": null,
+        "occurrence": 0,
+        "official_field_label": "Early withdrawal penalty",
+        "page_number": 1,
+        "raw_display_value": "",
+        "source_document_version_id": "deb65ef5c07a449f19e8a5a5"
+      },
+      {
+        "bounding_box": [
+          306.0,
+          570.88,
+          554.0,
+          588.43
+        ],
+        "box_number": "4",
+        "canonical_field_name": "federal",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "cents",
+        "expected_validation_status": "blank",
+        "field_id": "cff751743ce3c5437adb0d62",
+        "normalized_value": null,
+        "occurrence": 0,
+        "official_field_label": "Federal income tax withheld",
+        "page_number": 1,
+        "raw_display_value": "",
+        "source_document_version_id": "deb65ef5c07a449f19e8a5a5"
+      },
+      {
+        "bounding_box": [
+          522.625,
+          619.88,
+          555.0,
+          637.43
+        ],
+        "box_number": "8",
+        "canonical_field_name": "exempt",
+        "coordinate_system": "pdf_points_top_left_xyxy",
+        "data_type": "cents",
+        "expected_validation_status": "present",
+        "field_id": "aec46451d4e2b6e055fdd5c7",
+        "normalized_value": 8705,
+        "occurrence": 0,
+        "official_field_label": "Tax-exempt interest",
+        "page_number": 1,
+        "raw_display_value": "87.05",
+        "source_document_version_id": "deb65ef5c07a449f19e8a5a5"
+      }
+    ],
+    "file_hash": "9e6557984422b7ea7a3a91b22c7797de22b509ce4d9ecf150999a101532ec255",
+    "generation_seed": 2025,
+    "issuer_id": "b75a06c53a1d6203ffd605cd",
+    "issuer_name": "Cove Banks Test 01",
+    "page": {
+      "height": 792,
+      "page_number": 1,
+      "width": 612
+    },
+    "page_count": 1,
+    "relationships": [],
+    "supersedes_document_version_id": null,
+    "synthetic_client_id": "cf5ac42258c655da5acbb74e",
+    "tax_year": 2025,
+    "template_id": "1099-INT-1",
+    "transformation": null
+  }
+]

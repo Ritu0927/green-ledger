@@ -1,0 +1,26 @@
+{
+  "revision": "2.0",
+  "model": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "name": "qwen2.5:1.5b-instruct",
+  "langgraph": "1.3.6",
+  "sources": {
+    "backend/app/intake.py": "6c8ac9390b6f4dc06cb7c6789824d7bbdade1adf8b55444ea3e0457de5354f8f",
+    "backend/app/worker.py": "0b6c4c4be50c2abe78c3730bcc07c6e24482b1d6483e4a6790c398a650362e34",
+    "backend/app/auth.py": "c647a5de022fd13a75b027b09932c705ea3eb58bdd5b1a6e6730b8bb24f84b30",
+    "backend/app/db.py": "72d3efe48b55ebce254335726bd361718ff4efd48293803f3d0af0e5eb4f7cc8",
+    "backend/app/config.py": "397f189e543ea168d95817d21fab0af84554868e746a81d6962e87573f33d0ed",
+    "backend/app/domain.py": "8351ed1e980e4fe6aff32e082db7bebe67bf158fde12c3b84391f13269f3d269",
+    "backend/app/copilot_v2.py": "387b2bd17c2ca669890b1067281767cc10aae7d0c36a6cceb157ad7991aa8118",
+    "backend/app/clarifications.py": "2f55d9fd933f637a6de9f8d6d8d221fe698cd30608b790083c9754f14be053a9",
+    "backend/app/copilot.py": "16c3de1f60a2c3bca8faf7e0810bc8013fcfb95b2190a8c5a8c0ce0ea0dda7d8",
+    "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/copilot_tools.py": "c1ecd68f5dc89f5cf835594799b028e835e4f766558edc3917bd9de6df59ece9",
+    "backend/app/api.py": "36e46f043b96fff2a6264b0a13739d1e90d5c6af80ada2cd86dc003f1650731f",
+    "backend/app/storage.py": "38ae8345d8a0261a3777816f36f62bb85fb9bb7b25d846d6bcc658ce6e1ae2a8",
+    "backend/app/tables.py": "90f5f9b1193740244cd13dd0404bbb7456c5b03c70edd4b34270666b058a466c",
+    "backend/app/workspace.py": "cf8d8dd1cee06099c32e4f7466a4649ea9e7098d984d63eacf558368f8a164f5",
+    "backend/app/main.py": "364d013b86c96f548f870c81dc41f9eb74671c2d21cbef2e22871049b76a2f7d",
+    "backend/evaluate_v2.py": "b2e0f7c1a4b5d94343af6ee3e015b9a92da2b3a10dab1ab495f2f534c32d57cf"
+  },
+  "criteria": "exact intent plus content and source checks, all required; unanswerable requires no values or proposals; no retries"
+}

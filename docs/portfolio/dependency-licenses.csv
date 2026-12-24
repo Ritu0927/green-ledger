@@ -1,0 +1,319 @@
+scope,package,version,declared license,source
+api,Mako,1.4.3,MIT,installed wheel metadata
+api,MarkupSafe,3.0.4,BSD-3-Clause,installed wheel metadata
+api,PyYAML,6.0.5,MIT,installed wheel metadata
+api,Pygments,2.21.1,BSD-2-Clause,installed wheel metadata
+api,SQLAlchemy,2.0.59,MIT,installed wheel metadata
+api,alembic,1.20.1,MIT,installed wheel metadata
+api,annotated-doc,0.0.7,MIT,installed wheel metadata
+api,annotated-types,0.8.0,MIT,installed wheel metadata
+api,anyio,4.16.0,MIT,installed wheel metadata
+api,argon2-cffi,25.1.0,MIT,installed wheel metadata
+api,argon2-cffi-bindings,26.2.0,MIT,installed wheel metadata
+api,certifi,2026.11.20,MPL-2.0,installed wheel metadata
+api,cffi,2.1.1,MIT-0,installed wheel metadata
+api,charset-normalizer,3.5.3,MIT,installed wheel metadata
+api,click,8.5.1,BSD-3-Clause,installed wheel metadata
+api,coverage,7.18.0,Apache-2.0,installed wheel metadata
+api,distro,1.9.0,"Apache License, Version 2.0",installed wheel metadata
+api,fastapi,0.168.4,MIT,installed wheel metadata
+api,h11,0.16.0,MIT,installed wheel metadata
+api,httpcore,1.0.9,BSD-3-Clause,installed wheel metadata
+api,httpcore2,2.18.2,BSD-3-Clause,installed wheel metadata
+api,httpx,0.29.0,BSD-3-Clause,installed wheel metadata
+api,httpx2,2.18.2,BSD-3-Clause,installed wheel metadata
+api,idna,3.22,BSD-3-Clause,installed wheel metadata
+api,iniconfig,2.3.1,MIT,installed wheel metadata
+api,jsonpatch,1.49,BSD-3-Clause,installed wheel metadata
+api,jsonpointer,3.13,BSD-3-Clause,installed wheel metadata
+api,langchain-core,1.9.6,MIT,installed wheel metadata
+api,langchain-protocol,0.0.22,MIT,installed wheel metadata
+api,langgraph,1.3.6,MIT,installed wheel metadata
+api,langgraph-checkpoint,4.4.2,MIT,installed wheel metadata
+api,langgraph-prebuilt,1.2.0,MIT,installed wheel metadata
+api,langgraph-sdk,0.4.17,MIT,installed wheel metadata
+api,langsmith,0.18.3,MIT,installed wheel metadata
+api,meteorjson,3.13.0,MPL-2.0 AND (Apache-2.0 OR MIT),installed wheel metadata
+api,opentelemetry-api,1.46.2,Apache-2.0,installed wheel metadata
+api,ormsgpack,1.13.1,Apache-2.0 OR MIT,installed wheel metadata
+api,packaging,26.4,Apache-2.0 OR BSD-2-Clause,installed wheel metadata
+api,pillow,13.0.0,MIT-CMU,installed wheel metadata
+api,pluggy,1.7.0,MIT,installed wheel metadata
+api,psycopg,3.3.10,LGPL-3.0-only,installed wheel metadata
+api,psycopg-binary,3.3.10,LGPL-3.0-only,installed wheel metadata
+api,pycparser,3.12,BSD-3-Clause,installed wheel metadata
+api,pydantic,2.14.4,MIT,installed wheel metadata
+api,pydantic_core,2.50.5,MIT,installed wheel metadata
+api,pypdfium2,5.16.0,"BSD-3-Clause, Apache-2.0, dependency licenses",installed wheel metadata
+api,pytest,9.2.0,MIT,installed wheel metadata
+api,python-multipart,0.0.37,Apache-2.0,installed wheel metadata
+api,requests,2.34.2,Apache-2.0,installed wheel metadata
+api,requests-toolbelt,1.0.0,Apache 2.0,installed wheel metadata
+api,sniffio,1.3.1,MIT OR Apache-2.0,installed wheel metadata
+api,starlette,1.11.2,BSD-3-Clause,installed wheel metadata
+api,tenacity,9.2.1,Apache-2.0,installed wheel metadata
+api,truststore,0.10.5,MIT,installed wheel metadata
+api,typing-inspection,0.4.5,MIT,installed wheel metadata
+api,typing_extensions,4.16.0,PSF-2.0,installed wheel metadata
+api,urllib3,2.8.1,MIT,installed wheel metadata
+api,uuid_utils,1.3.0,BSD-3-Clause,installed wheel metadata
+api,uvicorn,0.58.0,BSD-3-Clause,installed wheel metadata
+api,websockets,17.4,BSD-3-Clause,installed wheel metadata
+api,xxhash,4.1.0,BSD-2-Clause,installed wheel metadata
+api,zstandard,0.26.0,BSD-3-Clause,installed wheel metadata
+npm,cookie,1.1.1,MIT,package-lock.json
+npm,js-tokens,4.0.0,MIT,package-lock.json
+npm,loose-envify,1.4.0,MIT,package-lock.json
+npm,react,18.3.1,MIT,package-lock.json
+npm,react-dom,18.3.1,MIT,package-lock.json
+npm,react-router,7.18.8,MIT,package-lock.json
+npm,react-router-dom,7.18.8,MIT,package-lock.json
+npm,scheduler,0.23.2,MIT,package-lock.json
+npm,set-cookie-parser,2.7.3,MIT,package-lock.json
+npm dev,@asamuzakjp/css-color,5.1.11,MIT,package-lock.json
+npm dev,@asamuzakjp/dom-selector,7.1.1,MIT,package-lock.json
+npm dev,@asamuzakjp/generational-cache,1.0.1,MIT,package-lock.json
+npm dev,@asamuzakjp/nwsapi,2.3.9,MIT,package-lock.json
+npm dev,@babel/code-frame,7.29.20,MIT,package-lock.json
+npm dev,@babel/helper-string-parser,7.29.20,MIT,package-lock.json
+npm dev,@babel/helper-validator-identifier,7.29.20,MIT,package-lock.json
+npm dev,@babel/parser,7.29.21,MIT,package-lock.json
+npm dev,@babel/runtime,7.29.20,MIT,package-lock.json
+npm dev,@babel/types,7.29.20,MIT,package-lock.json
+npm dev,@bcoe/v8-coverage,1.0.2,MIT,package-lock.json
+npm dev,@bramus/specificity,2.4.6,MIT,package-lock.json
+npm dev,@cacheable/memory,2.2.2,MIT,package-lock.json
+npm dev,@cacheable/utils,2.5.2,MIT,package-lock.json
+npm dev,@csstools/color-helpers,6.1.3,MIT-0,package-lock.json
+npm dev,@csstools/css-calc,3.4.4,MIT,package-lock.json
+npm dev,@csstools/css-color-parser,4.2.8,MIT,package-lock.json
+npm dev,@csstools/css-parser-algorithms,4.0.3,MIT,package-lock.json
+npm dev,@csstools/css-syntax-patches-for-csstree,1.1.17,MIT-0,package-lock.json
+npm dev,@csstools/css-tokenizer,4.0.3,MIT,package-lock.json
+npm dev,@esbuild/aix-ppc64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/android-arm,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/android-arm64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/android-x64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/darwin-arm64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/darwin-x64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/freebsd-arm64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/freebsd-x64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/linux-arm,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/linux-arm64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/linux-ia32,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/linux-loong64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/linux-mips64el,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/linux-ppc64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/linux-riscv64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/linux-s390x,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/linux-x64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/netbsd-arm64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/netbsd-x64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/openbsd-arm64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/openbsd-x64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/openharmony-arm64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/sunos-x64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/win32-arm64,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/win32-ia32,0.28.2,MIT,package-lock.json
+npm dev,@esbuild/win32-x64,0.28.2,MIT,package-lock.json
+npm dev,@eslint-community/eslint-utils,4.10.1,MIT,package-lock.json
+npm dev,@eslint-community/regexpp,4.12.4,MIT,package-lock.json
+npm dev,@eslint/config-array,0.23.7,Apache-2.0,package-lock.json
+npm dev,@eslint/config-helpers,0.7.0,Apache-2.0,package-lock.json
+npm dev,@eslint/core,1.2.1,Apache-2.0,package-lock.json
+npm dev,@eslint/js,10.0.1,MIT,package-lock.json
+npm dev,@eslint/object-schema,3.0.5,Apache-2.0,package-lock.json
+npm dev,@eslint/plugin-kit,0.7.3,Apache-2.0,package-lock.json
+npm dev,@exodus/bytes,1.16.0,MIT,package-lock.json
+npm dev,@humanfs/core,0.19.2,Apache-2.0,package-lock.json
+npm dev,@humanfs/node,0.16.8,Apache-2.0,package-lock.json
+npm dev,@humanfs/types,0.15.0,Apache-2.0,package-lock.json
+npm dev,@humanwhocodes/module-importer,1.0.1,Apache-2.0,package-lock.json
+npm dev,@humanwhocodes/retry,0.4.3,Apache-2.0,package-lock.json
+npm dev,@isaacs/nonrecursive-glob-match,1.1.10,BlueOak-1.0.0,package-lock.json
+npm dev,@jridgewell/resolve-uri,3.1.3,MIT,package-lock.json
+npm dev,@jridgewell/sourcemap-codec,1.6.0,MIT,package-lock.json
+npm dev,@jridgewell/trace-mapping,0.3.31,MIT,package-lock.json
+npm dev,@keyv/bigmap,1.3.1,MIT,package-lock.json
+npm dev,@keyv/serialize,1.1.1,MIT,package-lock.json
+npm dev,@playwright/test,1.66.1,Apache-2.0,package-lock.json
+npm dev,@rollup/rollup-android-arm-eabi,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-android-arm64,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-darwin-arm64,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-darwin-x64,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-freebsd-arm64,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-freebsd-x64,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-linux-arm-gnueabihf,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-linux-arm-musleabihf,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-linux-arm64-gnu,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-linux-arm64-musl,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-linux-loong64-gnu,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-linux-loong64-musl,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-linux-ppc64-gnu,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-linux-ppc64-musl,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-linux-riscv64-gnu,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-linux-riscv64-musl,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-linux-s390x-gnu,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-linux-x64-gnu,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-linux-x64-musl,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-openbsd-x64,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-openharmony-arm64,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-win32-arm64-msvc,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-win32-ia32-msvc,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-win32-x64-gnu,4.62.2,MIT,package-lock.json
+npm dev,@rollup/rollup-win32-x64-msvc,4.62.2,MIT,package-lock.json
+npm dev,@testing-library/dom,10.4.2,MIT,package-lock.json
+npm dev,@testing-library/react,16.3.3,MIT,package-lock.json
+npm dev,@types/aria-query,5.0.4,MIT,package-lock.json
+npm dev,@types/chai,5.2.3,MIT,package-lock.json
+npm dev,@types/deep-eql,4.0.2,MIT,package-lock.json
+npm dev,@types/estree,1.0.9,MIT,package-lock.json
+npm dev,@types/json-schema,7.0.15,MIT,package-lock.json
+npm dev,@vitest/coverage-v8,5.1.2,MIT,package-lock.json
+npm dev,@vitest/istanbul-lib-coverage,2.2.0,MIT,package-lock.json
+npm dev,@vitest/istanbul-lib-report,2.2.0,MIT,package-lock.json
+npm dev,@vitest/mocker,5.1.2,MIT,package-lock.json
+npm dev,@vitest/spy,5.1.2,MIT,package-lock.json
+npm dev,acorn,8.19.2,MIT,package-lock.json
+npm dev,acorn-jsx,5.3.2,MIT,package-lock.json
+npm dev,ajv,6.15.0,MIT,package-lock.json
+npm dev,ansi-regex,5.0.1,MIT,package-lock.json
+npm dev,ansi-styles,5.2.0,MIT,package-lock.json
+npm dev,aria-query,5.3.0,Apache-2.0,package-lock.json
+npm dev,assertion-error,2.0.1,MIT,package-lock.json
+npm dev,ast-v8-to-istanbul,1.1.1,MIT,package-lock.json
+npm dev,balanced-match,4.0.4,MIT,package-lock.json
+npm dev,bidi-js,1.1.0,MIT,package-lock.json
+npm dev,brace-expansion,5.1.6,MIT,package-lock.json
+npm dev,cacheable,2.6.0,MIT,package-lock.json
+npm dev,chai,6.3.0,MIT,package-lock.json
+npm dev,cross-spawn,7.1.2,MIT,package-lock.json
+npm dev,css-tree,3.2.1,MIT,package-lock.json
+npm dev,data-urls,7.0.0,MIT,package-lock.json
+npm dev,debug,4.4.3,MIT,package-lock.json
+npm dev,decimal.js,10.6.0,MIT,package-lock.json
+npm dev,deep-is,0.1.4,MIT,package-lock.json
+npm dev,dequal,2.0.3,MIT,package-lock.json
+npm dev,dom-accessibility-api,0.5.16,MIT,package-lock.json
+npm dev,entities,9.0.0,BSD-2-Clause,package-lock.json
+npm dev,es-module-lexer,2.3.2,MIT,package-lock.json
+npm dev,esbuild,0.28.2,MIT,package-lock.json
+npm dev,escape-string-regexp,4.0.0,MIT,package-lock.json
+npm dev,eslint,10.17.0,MIT,package-lock.json
+npm dev,eslint-scope,9.1.3,BSD-2-Clause,package-lock.json
+npm dev,eslint-visitor-keys,3.4.3,Apache-2.0,package-lock.json
+npm dev,eslint-visitor-keys,5.0.1,Apache-2.0,package-lock.json
+npm dev,espree,11.2.0,BSD-2-Clause,package-lock.json
+npm dev,esquery,1.7.0,BSD-3-Clause,package-lock.json
+npm dev,estraverse,5.3.0,BSD-2-Clause,package-lock.json
+npm dev,estree-walker,3.0.3,MIT,package-lock.json
+npm dev,esutils,2.0.3,BSD-2-Clause,package-lock.json
+npm dev,expect-type,1.4.0,Apache-2.0,package-lock.json
+npm dev,fast-deep-equal,3.1.3,MIT,package-lock.json
+npm dev,fast-json-stable-stringify,2.1.0,MIT,package-lock.json
+npm dev,fast-levenshtein,2.0.6,MIT,package-lock.json
+npm dev,fdir,6.5.0,MIT,package-lock.json
+npm dev,file-entry-cache,11.1.7,MIT,package-lock.json
+npm dev,find-up,5.0.0,MIT,package-lock.json
+npm dev,flat-cache,6.1.25,MIT,package-lock.json
+npm dev,flatted,3.6.1,ISC,package-lock.json
+npm dev,fsevents,2.3.3,MIT,package-lock.json
+npm dev,glob-parent,6.0.2,ISC,package-lock.json
+npm dev,globals,17.15.1,MIT,package-lock.json
+npm dev,hashery,1.5.1,MIT,package-lock.json
+npm dev,hashery,3.0.6,MIT,package-lock.json
+npm dev,hookified,1.15.1,MIT,package-lock.json
+npm dev,hookified,3.3.1,MIT,package-lock.json
+npm dev,html-encoding-sniffer,6.0.0,MIT,package-lock.json
+npm dev,ignore,5.3.2,MIT,package-lock.json
+npm dev,imurmurhash,0.1.4,MIT,package-lock.json
+npm dev,is-extglob,2.1.1,MIT,package-lock.json
+npm dev,is-glob,4.0.3,MIT,package-lock.json
+npm dev,is-potential-custom-element-name,1.0.1,MIT,package-lock.json
+npm dev,isexe,2.0.0,ISC,package-lock.json
+npm dev,js-tokens,10.0.3,MIT,package-lock.json
+npm dev,jsdom,29.1.1,MIT,package-lock.json
+npm dev,json-schema-traverse,0.4.1,MIT,package-lock.json
+npm dev,json-stable-stringify-without-jsonify,1.0.1,MIT,package-lock.json
+npm dev,keyv,5.6.0,MIT,package-lock.json
+npm dev,levn,0.4.1,MIT,package-lock.json
+npm dev,locate-path,6.0.0,MIT,package-lock.json
+npm dev,lru-cache,11.6.6,BlueOak-1.0.0,package-lock.json
+npm dev,lz-string,1.5.0,MIT,package-lock.json
+npm dev,magic-string,1.5.2,MIT,package-lock.json
+npm dev,magicast,0.5.5,MIT,package-lock.json
+npm dev,mdn-data,2.27.1,CC0-1.0,package-lock.json
+npm dev,minimatch,11.0.22,BlueOak-1.0.0,package-lock.json
+npm dev,ms,2.1.3,MIT,package-lock.json
+npm dev,nanoid,3.3.20,MIT,package-lock.json
+npm dev,natural-compare,1.4.0,MIT,package-lock.json
+npm dev,obug,3.0.0,MIT,package-lock.json
+npm dev,optionator,0.9.4,MIT,package-lock.json
+npm dev,p-limit,3.1.0,MIT,package-lock.json
+npm dev,p-locate,5.0.0,MIT,package-lock.json
+npm dev,parse5,8.1.1,MIT,package-lock.json
+npm dev,path-exists,4.0.0,MIT,package-lock.json
+npm dev,path-key,3.1.1,MIT,package-lock.json
+npm dev,picocolors,1.1.1,ISC,package-lock.json
+npm dev,picomatch,4.0.7,MIT,package-lock.json
+npm dev,playwright,1.66.1,Apache-2.0,package-lock.json
+npm dev,playwright-core,1.66.1,Apache-2.0,package-lock.json
+npm dev,postcss,8.5.35,MIT,package-lock.json
+npm dev,prelude-ls,1.2.1,MIT,package-lock.json
+npm dev,pretty-format,27.5.1,MIT,package-lock.json
+npm dev,punycode,2.3.1,MIT,package-lock.json
+npm dev,qified,0.13.4,MIT,package-lock.json
+npm dev,react-is,17.0.2,MIT,package-lock.json
+npm dev,require-from-string,2.0.2,MIT,package-lock.json
+npm dev,rollup,4.62.2,MIT,package-lock.json
+npm dev,saxes,6.0.0,ISC,package-lock.json
+npm dev,shebang-command,2.0.0,MIT,package-lock.json
+npm dev,shebang-regex,3.0.0,MIT,package-lock.json
+npm dev,source-map-js,1.3.0,BSD-3-Clause,package-lock.json
+npm dev,std-env,4.3.0,MIT,package-lock.json
+npm dev,symbol-tree,3.2.4,MIT,package-lock.json
+npm dev,tinybench,6.2.6,MIT,package-lock.json
+npm dev,tinyexec,1.6.0,MIT,package-lock.json
+npm dev,tinyglobby,0.2.17,MIT,package-lock.json
+npm dev,tinyrainbow,3.2.1,MIT,package-lock.json
+npm dev,tldts,7.6.10,MIT,package-lock.json
+npm dev,tldts-core,7.6.10,MIT,package-lock.json
+npm dev,tough-cookie,6.1.1,BSD-3-Clause,package-lock.json
+npm dev,tr46,6.0.0,MIT,package-lock.json
+npm dev,type-check,0.4.0,MIT,package-lock.json
+npm dev,undici,7.30.5,MIT,package-lock.json
+npm dev,uri-js,4.4.1,BSD-2-Clause,package-lock.json
+npm dev,vite,7.3.8,MIT,package-lock.json
+npm dev,vitest,5.1.2,MIT,package-lock.json
+npm dev,w3c-xmlserializer,5.0.0,MIT,package-lock.json
+npm dev,webidl-conversions,8.0.1,BSD-2-Clause,package-lock.json
+npm dev,whatwg-mimetype,5.0.0,MIT,package-lock.json
+npm dev,whatwg-url,16.0.1,MIT,package-lock.json
+npm dev,which,2.0.2,ISC,package-lock.json
+npm dev,why-is-node-running,3.2.1,MIT,package-lock.json
+npm dev,word-wrap,1.2.5,MIT,package-lock.json
+npm dev,xml-name-validator,5.0.0,Apache-2.0,package-lock.json
+npm dev,xmlchars,2.2.0,MIT,package-lock.json
+npm dev,yocto-queue,0.1.0,MIT,package-lock.json
+ocr,PyYAML,6.0.5,MIT,installed wheel metadata
+ocr,Pygments,2.21.1,BSD-2-Clause,installed wheel metadata
+ocr,RapidFuzz,4.0.1,MIT,installed wheel metadata
+ocr,annotated-types,0.8.0,MIT,installed wheel metadata
+ocr,charset-normalizer,3.5.3,MIT,installed wheel metadata
+ocr,flatbuffers,26.12.11,Apache 2.0,installed wheel metadata
+ocr,iniconfig,2.3.1,MIT,installed wheel metadata
+ocr,numpy,2.5.5,BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0,installed wheel metadata
+ocr,onnxruntime,1.32.0,MIT License,installed wheel metadata
+ocr,opencv-python-headless,5.1.0.95,Apache 2.0,installed wheel metadata
+ocr,packaging,26.4,Apache-2.0 OR BSD-2-Clause,installed wheel metadata
+ocr,pillow,13.0.0,MIT-CMU,installed wheel metadata
+ocr,pluggy,1.7.0,MIT,installed wheel metadata
+ocr,protobuf,7.37.1,BSD-3-Clause,installed wheel metadata
+ocr,pydantic,2.14.4,MIT,installed wheel metadata
+ocr,pydantic_core,2.50.5,MIT,installed wheel metadata
+ocr,pypdfium2,5.16.0,"BSD-3-Clause, Apache-2.0, dependency licenses",installed wheel metadata
+ocr,pytest,9.2.0,MIT,installed wheel metadata
+ocr,reportlab,5.2.0,BSD (ReportLab terms),installed wheel metadata
+ocr,tesserocr,2.13.0,MIT,installed wheel metadata
+ocr,typing-inspection,0.4.5,MIT,installed wheel metadata
+ocr,typing_extensions,4.16.0,PSF-2.0,installed wheel metadata

@@ -1,0 +1,225 @@
+[
+  {
+    "id": "personal-household",
+    "title": "Personal and household",
+    "description": "Tell us about household changes that may affect this return.",
+    "questions": [
+      {
+        "id": "addressChanged",
+        "label": "Did your home address change during the tax year?",
+        "type": "yes-no"
+      },
+      {
+        "id": "maritalStatusChanged",
+        "label": "Did your marital status change?",
+        "type": "yes-no"
+      },
+      {
+        "id": "hasDependents",
+        "label": "Do you have any dependents?",
+        "type": "yes-no"
+      },
+      {
+        "id": "dependentCount",
+        "label": "How many dependents do you have?",
+        "type": "single-select",
+        "options": [
+          "1",
+          "2",
+          "3+"
+        ],
+        "when": [
+          "hasDependents"
+        ]
+      },
+      {
+        "id": "paidDependentCare",
+        "label": "Did you pay for child or dependent care?",
+        "type": "yes-no"
+      },
+      {
+        "id": "dependentAddedRemoved",
+        "label": "Did you add or remove a dependent this year?",
+        "type": "yes-no",
+        "when": [
+          "hasDependents"
+        ]
+      },
+      {
+        "id": "hasCareProviderTaxId",
+        "label": "Do you have the care provider's name and tax ID?",
+        "type": "yes-no",
+        "when": [
+          "paidDependentCare"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "employment-income",
+    "title": "Employment and income",
+    "description": "A short intake for jobs, contractor work, and other income sources.",
+    "questions": [
+      {
+        "id": "workedForEmployers",
+        "label": "Did you work for one or more employers?",
+        "type": "yes-no"
+      },
+      {
+        "id": "employerCount",
+        "label": "How many employers did you have?",
+        "type": "single-select",
+        "options": [
+          "1",
+          "2",
+          "3+"
+        ],
+        "when": [
+          "workedForEmployers"
+        ]
+      },
+      {
+        "id": "contractorIncome",
+        "label": "Did you receive freelance or contractor income?",
+        "type": "yes-no"
+      },
+      {
+        "id": "unemploymentIncome",
+        "label": "Did you receive unemployment compensation?",
+        "type": "yes-no"
+      },
+      {
+        "id": "retirementIncome",
+        "label": "Did you receive retirement or pension income?",
+        "type": "yes-no"
+      }
+    ]
+  },
+  {
+    "id": "investments-banking",
+    "title": "Investments and banking",
+    "description": "Let us know about interest, dividends, and investment activity.",
+    "questions": [
+      {
+        "id": "bankInterest",
+        "label": "Did you earn bank interest?",
+        "type": "yes-no"
+      },
+      {
+        "id": "interestAccountCount",
+        "label": "How many banks or interest-bearing accounts did you have?",
+        "type": "single-select",
+        "options": [
+          "1",
+          "2",
+          "3+"
+        ],
+        "when": [
+          "bankInterest"
+        ]
+      },
+      {
+        "id": "dividends",
+        "label": "Did you receive dividends?",
+        "type": "yes-no"
+      },
+      {
+        "id": "soldInvestments",
+        "label": "Did you sell stocks, funds, cryptocurrency, or other investments?",
+        "type": "yes-no"
+      },
+      {
+        "id": "foreignAccounts",
+        "label": "Did you hold any foreign financial accounts?",
+        "type": "yes-no"
+      }
+    ]
+  },
+  {
+    "id": "housing-education-deductions",
+    "title": "Housing, education, and deductions",
+    "description": "Answer only the items that changed or apply this year.",
+    "questions": [
+      {
+        "id": "ownedHome",
+        "label": "Did you own a home?",
+        "type": "yes-no"
+      },
+      {
+        "id": "mortgageInterest",
+        "label": "Did you pay mortgage interest?",
+        "type": "yes-no",
+        "when": [
+          "ownedHome"
+        ]
+      },
+      {
+        "id": "educationExpenses",
+        "label": "Did you pay tuition or education expenses?",
+        "type": "yes-no"
+      },
+      {
+        "id": "charitableDonations",
+        "label": "Did you make charitable donations?",
+        "type": "yes-no"
+      },
+      {
+        "id": "medicalExpenses",
+        "label": "Did you have significant medical expenses?",
+        "type": "yes-no"
+      }
+    ]
+  },
+  {
+    "id": "business-other",
+    "title": "Business and other situations",
+    "description": "A narrow check for business activity, 1099 income, and rental work.",
+    "questions": [
+      {
+        "id": "operatedBusiness",
+        "label": "Did you operate a business?",
+        "type": "yes-no"
+      },
+      {
+        "id": "received1099Nec",
+        "label": "Did you receive 1099-NEC income?",
+        "type": "yes-no",
+        "when": [
+          "contractorIncome",
+          "operatedBusiness"
+        ]
+      },
+      {
+        "id": "businessExpenses",
+        "label": "Did you have business expenses?",
+        "type": "yes-no",
+        "when": [
+          "contractorIncome",
+          "operatedBusiness"
+        ]
+      },
+      {
+        "id": "businessVehicle",
+        "label": "Did you use a vehicle for business?",
+        "type": "yes-no",
+        "when": [
+          "operatedBusiness"
+        ]
+      },
+      {
+        "id": "rentalIncome",
+        "label": "Did you receive rental income?",
+        "type": "yes-no"
+      },
+      {
+        "id": "businessRecordsReady",
+        "label": "Are income and expense records available?",
+        "type": "yes-no",
+        "when": [
+          "operatedBusiness",
+          "contractorIncome"
+        ]
+      }
+    ]
+  }
+]

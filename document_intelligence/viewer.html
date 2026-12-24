@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Ledger · Evidence review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f3;color:#183531;font:14px/1.45 system-ui,sans-serif}
+header{background:#0b3531;color:white;padding:18px 4%;display:flex;align-items:center;gap:14px}
+header strong{font: bold 23px Georgia}header span{margin-left:auto;font-size:12px;color:#b6e2d2}
+.logo{background:#b6eecc;color:#113b33;border-radius:8px;font:bold 20px Georgia;padding:5px 10px}
+main{max-width:1500px;margin:auto;padding:24px 3.7%}h1{font:32px Georgia;margin:6px 0}h2{font-size:16px;margin:0}small,.cap{font-size:11px;font-weight:650;color:#526e68;letter-spacing:1px;text-transform:uppercase}
+p{color:#50655f;margin:4px 0}.summary,.filters,.line{display:flex;align-items:center;gap:14px}.summary>div{flex:1.3}
+button,select{font:inherit;color:inherit;background:white;border:1px solid #cedbd5;border-radius:8px;min-width:0;cursor:pointer;padding:9px 12px}
+button:hover,select:hover{background:#f1faf5}button.tab{text-align:left;flex:1;padding:14px 18px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px}
+.tab b{font-size:22px;font-variant-numeric:tabular-nums}.tab span{font-size:12px}.tab[aria-pressed=true]{border-color:#08775e;background:#e1f6ec;box-shadow:0 0 0 1px #08775e}
+.filters{margin:21px 0 16px;flex-wrap:wrap}.filters label{display:grid;gap:5px}.grow{flex:1}.filters select{width:100%}
+.grid{display:grid;grid-template-columns:46% minmax(0,1fr);gap:18px;align-items:start}
+article{background:white;border:1px solid #d9e2dd;border-radius:12px;overflow:hidden}.line{padding:14px 18px;justify-content:space-between;flex-wrap:wrap}
+.paper{padding:13px;background:#e2eae6}.sheet{position:relative;box-shadow:0 2px 8px #18353120}img,svg{display:block;width:100%}svg{position:absolute;inset:0;height:100%;pointer-events:none}
+.legend{font-size:12px;display:flex;padding:12px;justify-content:space-evenly;flex-wrap:wrap;gap:8px}
+.legend i{display:inline-block;width:17px;height:10px;border:2px solid #087a61;margin-right:4px}.legend .truth{border:2px dashed #5153bf}.legend .anchor{border-color:#cf8916}
+.detail{padding:16px 18px;background:#f3f8f6;border-block:1px solid #dce6e1}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.values div{min-width:0}.values b{display:block;overflow-wrap:anywhere;margin-top:3px}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:13px}th,td{padding:10px 12px;border-bottom:1px solid #e4ebe7;overflow-wrap:anywhere}th{font-size:11px;text-transform:uppercase;color:#657972}td:first-child{width:36%}td button{text-align:left;padding:0;border:none;background:transparent;font-weight:600}
+tr.active{background:#e1f6ec;box-shadow:inset 4px 0 #08775e}tbody tr{cursor:pointer}tbody tr:hover{background:#eef7f3}.pill{font-size:11px;white-space:nowrap;border-radius:5px;padding:4px 7px;background:#e1f6ec;color:#126046;font-weight:650}
+.missing{color:#8d5004;background:#fff1d6}.wrong{background:#fde1db;color:#af3923}.uncertain{background:#f0e8ff;color:#6836a5}.empty{background:#eef1f1;color:#475b5a}
+#note{font-size:12px;overflow-wrap:anywhere}footer{padding:20px 0;color:#547067;font-size:12px}
+@media(max-width:900px){.grid{display:block}.summary{flex-wrap:wrap}.summary>div{flex-basis:100%}article{margin-bottom:14px}.filters label{max-width:100%}td,th{padding:9px 5px}}
+
+#comparison{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+#comparison div{flex:1;min-width:106px;border-left:2px solid #80bca6;padding-left:9px;overflow-wrap:anywhere}
+#comparison b{display:block}#path{padding:0 18px 12px;font-size:12px}
+#boxes .token{pointer-events:all;cursor:help}#boxes .token:hover{fill:#44bbbd;fill-opacity:.24}
+</style>
+<header><div class="logo">G</div><strong>Green Ledger</strong> / Evidence review<span id="scope"></span></header>
+<main><div class="summary"><div><div class="cap">Native PDF benchmark</div><h1>Inspect the evidence</h1><p>Compare each reading with its source.</p></div></div>
+<div class="filters">
+<label><small>Form</small><select id="kind"><option value="">All forms</option><option>W-2</option><option>1099-INT</option></select></label>
+<label class="grow"><small>Document</small><select id="file"></select></label>
+<label><small>Field outcome</small><select id="filter"><option value="">All outcomes</option><option value="review">Review flags</option><option value="issues">All issues</option></select></label>
+<label><small>Overlays</small><select id="overlay"><option>Both</option><option>Predictions</option><option>Ground truth</option><option>None</option></select></label>
+</div>
+<div class="grid"><article><div class="line"><h2>Source page</h2><small id="route"></small></div>
+<div class="paper"><div class="sheet"><img id="image" alt="Rendered synthetic source page"><svg id="boxes"></svg></div></div>
+<div class="legend"><span><i></i>Prediction</span><span><i class="truth"></i>Ground truth</span><span><i class="anchor"></i>Label</span></div></article>
+<article><div class="line"><h2 id="title"></h2><span id="status" class="pill"></span></div>
+<div class="detail"><small id="field"></small><div class="values" id="values"></div><p id="note"></p></div>
+<table><thead><tr><th>Field</th><th>Extracted</th><th>Outcome</th><th>IoU</th></tr></thead><tbody id="rows"></tbody></table>
+</article></div><footer>Fictional data only · Money normalized to integer cents · Native field F1 excludes empty targets · Machine results have no professional signoff.</footer></main>
+<script>
+const data=/*PAYLOAD*/;
+const el=id=>document.getElementById(id), text=(id,s)=>el(id).textContent=s;
+const {docs,metrics}=data;
+const ocr=Boolean(data.sources);
+if(ocr){
+ document.querySelector('.cap').textContent='Offline OCR benchmark';
+ document.querySelector('footer').textContent='Fictional data · Integer cents · Stage timings for hybrid are replay estimates · Scores are engine-specific, never verification.';
+ document.querySelector('.filters').insertAdjacentHTML('beforeend','<label><small>Page view</small><select id="layer"><option>Scan</option><option>Original</option><option>Basic preprocessing</option></select></label><label><small>Tokens</small><select id="tokens"><option>Off</option><option>Tesseract</option><option>PP-OCR</option></select></label>');
+ el('layer').onchange=el('tokens').onchange=refresh;
+ el('note').insertAdjacentHTML('afterend','<div id="comparison"></div>');
+ el('route').parentNode.insertAdjacentHTML('afterend','<p id="path"></p>');
+}
+docs.sort((a,b)=>Number(a.pair[0].scan)-Number(b.pair[0].scan));
+let provider=0,selected='',current=0;
+const empty='—',opt=(id,s,v)=>el(id).add(new Option(s,v));
+function node(tag,content,parent,cls){const n=document.createElement(tag);n.textContent=content;if(cls)n.className=cls;parent.append(n);return n}
+text('scope',metrics[0].part.toUpperCase()+'   /   '+docs.length+' synthetic PDFs');
+metrics.forEach((m,i)=>{
+ const btn=node('button','',document.querySelector('.summary'),'tab');
+ node('strong',ocr?m.name:(i?'B   ':'A   ')+m.name+'  ·  '+m.version,btn);node('b',(m.scores.f1*100).toFixed(2)+'%',btn);
+ node('span',m.scores.correct+' / '+m.scores.expected+' populated fields',btn);node('small',ocr?'Field F1':'Native F1',btn);
+ btn.onclick=()=>{provider=i;refresh()};
+});
+const categories=new Set(docs.flatMap(d=>d.pair.flatMap(p=>p.rows.map(r=>r.error))));
+for(const c of categories)opt('filter',c,c);
+function list(){
+ el('file').replaceChildren();
+ docs.forEach(({pair},i)=>{const d=pair[0];if(!el('kind').value||el('kind').value===d.type)
+ opt('file',String(i+1).padStart(3,'0')+' · '+d.type+' · '+d.issuer+(d.scan?' · scan':d.corrected?' · corrected':d.duplicate?' · duplicate':''),i)});
+ current=Number(el('file').value);refresh()
+}
+function draw(r){
+ const svg=el('boxes'),mode=el('overlay').value,o=r.observation;
+ svg.replaceChildren();
+ function shape(tag,attrs){const n=document.createElementNS(svg.namespaceURI,tag);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));svg.append(n)}
+ function rect(b,color,dash=''){if(!b)return;
+ shape('rect',{x:b[0]-2,y:b[1]-2,width:b[2]-b[0]+4,height:b[3]-b[1]+4,fill:color,'fill-opacity':.1,stroke:color,'stroke-width':2,'stroke-dasharray':dash})}
+ if(ocr){
+  if(el('layer').value==='Original')return;
+  const layer=docs[current].layers[el('tokens').selectedIndex===1?'tess':'onnx'];
+  if(el('tokens').selectedIndex)for(const [b,t,s] of layer){
+   shape('rect',{class:'token',x:b[0],y:b[1],width:b[2]-b[0],height:b[3]-b[1],fill:'transparent',stroke:'#108ab0','stroke-width':.55});
+   const title=document.createElementNS(svg.namespaceURI,'title');title.textContent=t+' · '+s;svg.lastChild.append(title)
+  }
+ }
+ if(['Both','Predictions'].includes(mode)){
+ const a=o.label_box,b=o.bounding_box;
+ if(a&&b)shape('line',{x1:a[2],y1:a[3],x2:b[0],y2:b[1],stroke:'#b57811','stroke-dasharray':'3 2'});
+ rect(a,'#cf8916');rect(b,'#087a61');if(!b)for(const c of o.alternative_candidates||[])rect(c.box,'#7841bf')
+ }
+ if(['Both','Ground truth'].includes(mode))rect(r.target,'#5153bf','5 3')
+}
+function refresh(){
+ document.querySelectorAll('.tab').forEach((b,i)=>b.setAttribute('aria-pressed',i===provider));
+ const doc=docs[current],d=doc.pair[provider],mode=el('filter').value;
+ const img=el('image');if(ocr){
+  img.src='data:image/jpeg;base64,'+[doc.preview,data.sources[doc.source],doc.basic][el('layer').selectedIndex];
+  text('path',el('layer').value==='Original'?'Clean reference · Scan coordinates hidden':d.history);
+  el('comparison').replaceChildren()
+ }else if(img.dataset.id!==String(current)){img.src='data:image/png;base64,'+doc.preview;img.dataset.id=current}
+ el('boxes').setAttribute('viewBox','0 0 '+doc.width+' '+doc.height);
+ text('route',d.status.replaceAll('_',' '));text('title',d.predicted+' · '+d.rows.length+' slots');
+ text('status',d.review?'Review flagged':'No automated flag');el('status').className='pill '+(d.review?'missing':'');
+ const rows=el('rows'); rows.replaceChildren();
+ const matches=d.rows.filter(r=>!mode||(mode==='review'?r.observation.review_required:mode==='issues'?!['correct','blank'].includes(r.error):r.error===mode));
+ if(d.scan){text('field','Image-only source');text('note','Routed to OCR. No native observations or proposed values.');el('values').replaceChildren();el('boxes').replaceChildren();return}
+ if(!matches.length){text('field','No matching fields');text('note','Change the filter or select another document.');el('values').replaceChildren();el('boxes').replaceChildren();return}
+ function activate(tr,r){
+  rows.querySelectorAll('tr').forEach(t=>t.classList.toggle('active',t===tr));
+  selected=r.name+r.index; const o=r.observation;
+  text('field',o.detected_label||r.name);el('values').replaceChildren();
+  for(const [k,v] of [['Raw reading',o.raw_value],['Normalized',o.normalized_value],['Reference',r.value]]){
+   const item=node('div','',el('values'));node('small',k,item);node('b',v??empty,item)}
+  if(ocr){
+   el('comparison').replaceChildren();
+   doc.pair.forEach((res,i)=>{
+    const item=node('div','',el('comparison')),f=res.rows.find(x=>x.name===r.name&&x.index===r.index);
+    node('small',metrics[i].name,item);node('b',f?.observation.raw_value??empty,item);
+    node('span',(f?.error??'missing')+(f?.review?' ⚑':''),item)
+   })
+  }
+  text('note',[r.error,o.extraction_method,o.review_reason,o.candidate_score!=null?'Score '+o.candidate_score:null].filter(Boolean).join('  ·  '));draw(r)
+ }
+ let chosen;
+ matches.forEach(r=>{
+ const tr=node('tr','',rows),o=r.observation;
+ const label=node('td','',tr);node('button',r.name.replaceAll('_',' ')+(r.index?' #'+(1+r.index):''),label);
+ node('td',o.normalized_value??empty,tr);
+ let [cls,title]=r.error==='correct'?['','Correct']:r.error==='blank'?['empty','Blank']:r.error==='ambiguous'?['uncertain','Ambiguous']:r.error.includes('missing')?['missing','Missing']:['wrong',r.error==='invalid candidate'?'Invalid':'Incorrect'];
+ node('span',title+(o.review_required?' ⚑':''),node('td','',tr),'pill '+cls);
+ node('td',r.attempt?r.iou.toFixed(2):empty,tr);tr.onclick=()=>activate(tr,r);
+ if(!chosen||selected===r.name+r.index)chosen=tr;
+ });chosen.click();
+}
+el('kind').onchange=list;el('file').onchange=()=>{current=Number(el('file').value);refresh()};
+el('filter').onchange=()=>{
+ const mode=el('filter').value;
+ const available=Array.from(el('file').options).map(o=>Number(o.value));
+ const choices=available.filter(i=>!docs[i].pair[provider].scan && docs[i].pair[provider].rows.some(r=>
+ mode==='review'?r.observation.review_required:mode==='issues'?!['correct','blank'].includes(r.error):r.error===mode));
+ if(mode&&choices.length&&!choices.includes(current)){current=choices[0];el('file').value=String(current)}
+ refresh();
+};el('overlay').onchange=refresh;list();
+</script></html>
