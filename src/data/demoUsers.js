@@ -16,7 +16,7 @@ export const demoUsers = [
   },
   {
     id: "user-demo-preparer",
-    name: "Noah Patel",
+    name: "Noah Vale",
     email: "noah@demo.invalid",
     password: "offline-example",
     role: "preparer",
@@ -31,7 +31,7 @@ export const demoUsers = [
   },
   {
     id: "user-demo-reviewer",
-    name: "Maya Chen, CPA",
+    name: "Maya Lind, CPA",
     email: "maya@demo.invalid",
     password: "offline-example",
     role: "reviewer",
@@ -46,7 +46,7 @@ export const demoUsers = [
   },
   {
     id: "user-demo-admin",
-    name: "Jordan Lee",
+    name: "Jordan Bell",
     email: "jordan@demo.invalid",
     password: "offline-example",
     role: "admin",

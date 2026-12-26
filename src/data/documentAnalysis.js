@@ -6,7 +6,7 @@ export const documentAnalysisDefinitions = {
     documentType: "1099-INT",
     issuer: "First Harbor Bank",
     taxYear: 2025,
-    summary: "First Harbor Bank 1099-INT was classified successfully. Four fields were extracted. One field requires verification, and the client may need to provide a final version of the document.",
+    summary: "The bank statement contains four readings. Check the interest amount and establish whether this is the final copy.",
     extractedFields: [
       { name: "interestIncome", label: "Interest income", value: "$1,284.12", sourceLocation: "Page 1 · Box 1", confidence: 0.82, reviewStatus: reviewStatusByConfidence(0.82), returnValue: "$1,284" },
       { name: "accountEnding", label: "Account ending", value: "••••2184", sourceLocation: "Page 1", confidence: 0.96, reviewStatus: reviewStatusByConfidence(0.96), returnValue: "—" },
@@ -18,18 +18,18 @@ export const documentAnalysisDefinitions = {
         id: "alert-doc-001-1",
         resolveOnFieldReview: true,
         title: "Interest income requires verification",
-        reason: "The extracted amount is below the firm review-confidence threshold.",
+        reason: "Box 1 did not meet the automated reading threshold.",
         relatedField: "Interest income",
         supportingEvidence: "Return value currently rounds the extracted amount to the nearest dollar.",
         suggestedAction: "Compare Box 1 against the source document.",
         severity: "Medium",
         reviewStatus: "Open",
-        owner: "Noah Patel"
+        owner: "Noah Vale"
       },
       {
         id: "alert-doc-001-2",
         title: "Possible missing final 1099-INT",
-        reason: "The survey indicates bank-interest income, but the current upload may not be the final statement.",
+        reason: "The client reported interest, but this copy may predate the year-end statement.",
         relatedField: "Interest income",
         supportingEvidence: "Survey answers show two interest-bearing accounts but only one 1099-INT is present.",
         suggestedAction: "Request the final 1099-INT from the client.",
@@ -43,7 +43,7 @@ export const documentAnalysisDefinitions = {
     documentType: "W-2",
     issuer: "Acme Technologies",
     taxYear: 2025,
-    summary: "Acme Technologies W-2 was classified successfully. Six payroll fields were extracted and verified.",
+    summary: "All six payroll entries for Acme Technologies have a recorded verification.",
     extractedFields: [
       { name: "employerName", label: "Employer name", value: "Acme Technologies", sourceLocation: "Page 1", confidence: 0.99, reviewStatus: "Verified", verificationSource: "seeded", returnValue: "—" },
       { name: "ein", label: "EIN", value: "84-1129087", sourceLocation: "Page 1", confidence: 0.97, reviewStatus: "Verified", verificationSource: "seeded", returnValue: "—" },
@@ -58,7 +58,7 @@ export const documentAnalysisDefinitions = {
     documentType: "W-2",
     issuer: "Northstar Consulting",
     taxYear: 2025,
-    summary: "Northstar Consulting W-2 was classified successfully. Six payroll fields were extracted and verified.",
+    summary: "The second employer, Northstar Consulting, has six verified payroll entries.",
     extractedFields: [
       { name: "employerName", label: "Employer name", value: "Northstar Consulting", sourceLocation: "Page 1", confidence: 0.99, reviewStatus: "Verified", verificationSource: "seeded", returnValue: "—" },
       { name: "ein", label: "EIN", value: "36-2290184", sourceLocation: "Page 1", confidence: 0.97, reviewStatus: "Verified", verificationSource: "seeded", returnValue: "—" },
@@ -71,9 +71,9 @@ export const documentAnalysisDefinitions = {
   },
   "doc-015": {
     documentType: "1099-DIV",
-    issuer: "Vanguard",
+    issuer: "Larkspur Funds",
     taxYear: 2025,
-    summary: "Vanguard 1099-DIV was classified successfully. Four dividend fields were extracted, and one item still requires review.",
+    summary: "Check foreign tax paid before closing the four-field dividend review.",
     extractedFields: [
       { name: "ordinaryDividends", label: "Ordinary dividends", value: "$642.18", sourceLocation: "Page 1 · Box 1a", confidence: 0.91, reviewStatus: "High confidence", returnValue: "$642" },
       { name: "qualifiedDividends", label: "Qualified dividends", value: "$611.73", sourceLocation: "Page 1 · Box 1b", confidence: 0.87, reviewStatus: "Needs Review", returnValue: "$612" },
@@ -84,21 +84,21 @@ export const documentAnalysisDefinitions = {
       {
         id: "alert-doc-015-1",
         title: "Foreign tax may require review",
-        reason: "Foreign tax paid was extracted and may need reviewer confirmation before final mapping.",
+        reason: "The foreign tax entry needs a professional mapping decision.",
         relatedField: "Foreign tax paid",
         supportingEvidence: "The extracted amount is present, but no return mapping is currently linked.",
         suggestedAction: "Confirm foreign tax treatment before final review.",
         severity: "Medium",
         reviewStatus: "Open",
-        owner: "Maya Chen, CPA"
+        owner: "Maya Lind, CPA"
       }
     ]
   },
   "doc-016": {
     documentType: "1098",
-    issuer: "Horizon Mortgage",
+    issuer: "Millpond Mortgage",
     taxYear: 2025,
-    summary: "Horizon Mortgage Form 1098 can be processed. Mortgage-interest support is present, but return mapping still needs to be reviewed.",
+    summary: "The loan statement shows interest paid. Its connection to the draft still needs a check.",
     extractedFields: [
       { name: "mortgageInterest", label: "Mortgage interest", value: "$9,812.44", sourceLocation: "Page 1 · Box 1", confidence: 0.91, reviewStatus: "High confidence", returnValue: "—" },
       { name: "principal", label: "Outstanding principal", value: "$284,900.00", sourceLocation: "Page 1 · Box 2", confidence: 0.88, reviewStatus: "Needs Review", returnValue: "—" },
@@ -109,23 +109,23 @@ export const documentAnalysisDefinitions = {
       {
         id: "alert-doc-016-1",
         title: "Mortgage interest is not mapped",
-        reason: "Mortgage interest was extracted, but no linked return value is currently traced to this document.",
+        reason: "No draft field currently points to the interest on this loan statement.",
         relatedField: "Mortgage interest",
         supportingEvidence: "Schedule A currently has no traced mortgage-interest value for this return.",
         suggestedAction: "Review Schedule A mapping for this document.",
         severity: "Medium",
         reviewStatus: "Open",
-        owner: "Noah Patel"
+        owner: "Noah Vale"
       }
     ]
   },
   "doc-017": {
     documentType: "Dependent Care Statement",
-    issuer: "Bright Steps Learning Center",
+    issuer: "Pebblepath Care Learning Center",
     taxYear: 2025,
-    summary: "Bright Steps dependent-care support was classified successfully. Four fields were extracted, but provider information remains incomplete.",
+    summary: "Four care expense entries are available. The provider identifier remains unconfirmed.",
     extractedFields: [
-      { name: "providerName", label: "Provider name", value: "Bright Steps Learning Center", sourceLocation: "Page 1", confidence: 0.97, reviewStatus: "High confidence", returnValue: "—" },
+      { name: "providerName", label: "Provider name", value: "Pebblepath Care Learning Center", sourceLocation: "Page 1", confidence: 0.97, reviewStatus: "High confidence", returnValue: "—" },
       { name: "providerTaxId", label: "Provider tax ID", value: "Missing", sourceLocation: "Page 1", confidence: 0.73, reviewStatus: "Needs Review", returnValue: "—" },
       { name: "amountPaid", label: "Amount paid", value: "$3,200.00", sourceLocation: "Page 1", confidence: 0.81, reviewStatus: "Needs Review", returnValue: "$3,200" },
       { name: "dependentName", label: "Dependent name", value: "Lila Stone", sourceLocation: "Page 1", confidence: 0.94, reviewStatus: "High confidence", returnValue: "Lila Stone" }
@@ -134,7 +134,7 @@ export const documentAnalysisDefinitions = {
       {
         id: "alert-doc-017-1",
         title: "Provider tax ID is missing",
-        reason: "The care-provider tax ID could not be confirmed from the uploaded statement.",
+        reason: "The statement does not establish the provider’s tax identifier.",
         relatedField: "Provider tax ID",
         supportingEvidence: "The client reported dependent-care expenses, but the provider tax ID field is blank.",
         suggestedAction: "Request provider tax ID from the client.",
@@ -146,13 +146,13 @@ export const documentAnalysisDefinitions = {
         id: "alert-doc-017-2",
         resolveOnFieldReview: true,
         title: "Amount requires confirmation",
-        reason: "The dependent-care amount matches intake answers but still requires human review.",
+        reason: "The amount agrees with intake. A professional still needs to check the source.",
         relatedField: "Amount paid",
         supportingEvidence: "The amount matches the intake survey, but supporting provider details remain incomplete.",
         suggestedAction: "Confirm the total amount paid before credit review.",
         severity: "Medium",
         reviewStatus: "In Review",
-        owner: "Noah Patel"
+        owner: "Noah Vale"
       }
     ]
   },
@@ -160,7 +160,7 @@ export const documentAnalysisDefinitions = {
     documentType: "Identity Document",
     issuer: "Commonwealth of Massachusetts",
     taxYear: 2025,
-    summary: "State identification was classified successfully. Identity fields were extracted and verified.",
+    summary: "The identity check is complete for the fields on the state document.",
     extractedFields: [
       { name: "fullName", label: "Full name", value: "Avery Stone", sourceLocation: "Page 1", confidence: 0.99, reviewStatus: "Verified", verificationSource: "seeded", returnValue: "Avery Stone" },
       { name: "licenseNumber", label: "License number", value: "S••••4821", sourceLocation: "Page 1", confidence: 0.96, reviewStatus: "Verified", verificationSource: "seeded", returnValue: "—" }
@@ -171,7 +171,7 @@ export const documentAnalysisDefinitions = {
     documentType: "Contribution Summary",
     issuer: "Avery Stone",
     taxYear: 2025,
-    summary: "Contribution support is available for review. Donation totals were extracted, but receipt verification is still required.",
+    summary: "Compare the gift summary with the individual acknowledgments.",
     extractedFields: [
       { name: "donationTotal", label: "Contribution total", value: "$2,145.00", sourceLocation: "Page 1", confidence: 0.88, reviewStatus: "Needs Review", returnValue: "—" },
       { name: "cashContributions", label: "Cash contributions", value: "$1,780.00", sourceLocation: "Page 2", confidence: 0.86, reviewStatus: "Needs Review", returnValue: "—" },
@@ -182,45 +182,45 @@ export const documentAnalysisDefinitions = {
         id: "alert-doc-018-1",
         resolveOnFieldReview: true,
         title: "Contribution support requires verification",
-        reason: "The uploaded summary is present, but supporting receipts still need to be verified.",
+        reason: "Individual receipts have yet to be matched to this summary.",
         relatedField: "Contribution total",
         supportingEvidence: "The summary is available, but no receipt bundle has been confirmed.",
         suggestedAction: "Review the contribution summary against supporting receipts.",
         severity: "Medium",
         reviewStatus: "Open",
-        owner: "Maya Chen, CPA"
+        owner: "Maya Lind, CPA"
       }
     ]
   },
   "doc-019": {
     documentType: "1099-NEC",
-    issuer: "Lakeside Freelance",
+    issuer: "Sable Desk Freelance",
     processingFailed: true,
     taxYear: 2025,
-    summary: "Lakeside Freelance 1099-NEC could not be processed cleanly. Manual review is required before income can be used.",
+    summary: "The contractor form needs a manual check because the payer details are unclear.",
     extractedFields: [
-      { name: "payerName", label: "Payer name", value: "Lakeside Freelance", sourceLocation: "Page 1", confidence: 0.79, reviewStatus: "Needs Review", returnValue: "—" },
+      { name: "payerName", label: "Payer name", value: "Sable Desk Freelance", sourceLocation: "Page 1", confidence: 0.79, reviewStatus: "Needs Review", returnValue: "—" },
       { name: "nonemployeeCompensation", label: "Nonemployee compensation", value: "$8,940.00", sourceLocation: "Page 1 · Box 1", confidence: 0.78, reviewStatus: "Needs Review", returnValue: "—" }
     ],
     alerts: [
       {
         id: "alert-doc-019-1",
         title: "Document processing failed",
-        reason: "Key payer fields could not be extracted with sufficient confidence for direct use.",
+        reason: "The payer details were too unclear to use without a second reading.",
         relatedField: "Nonemployee compensation",
         supportingEvidence: "The primary amount and payer details were partially extracted but not trusted.",
         suggestedAction: "Review the document manually and confirm self-employment income support.",
         severity: "High",
         reviewStatus: "Open",
-        owner: "Noah Patel"
+        owner: "Noah Vale"
       }
     ]
   },
   "doc-020": {
     documentType: "1098-T",
-    issuer: "Metro University",
+    issuer: "Alder Quay University",
     taxYear: 2025,
-    summary: "Metro University 1098-T is ready for processing. Tuition and scholarship fields can be reviewed against the education-credit workflow.",
+    summary: "The tuition statement lists payments and scholarships. Review both entries before linking the form.",
     extractedFields: [
       { name: "paymentsReceived", label: "Payments received", value: "$6,400.00", sourceLocation: "Page 1 · Box 1", confidence: 0.92, reviewStatus: "High confidence", returnValue: "—" },
       { name: "scholarships", label: "Scholarships or grants", value: "$1,200.00", sourceLocation: "Page 1 · Box 5", confidence: 0.9, reviewStatus: "High confidence", returnValue: "—" },
@@ -230,13 +230,13 @@ export const documentAnalysisDefinitions = {
       {
         id: "alert-doc-020-1",
         title: "Education expenses are not mapped",
-        reason: "Tuition support is available, but no education-credit mapping is linked to the active return yet.",
+        reason: "The tuition statement has no linked education entry in the current draft.",
         relatedField: "Payments received",
         supportingEvidence: "The document is present, but the return currently has no traced education-credit support.",
         suggestedAction: "Review education-credit eligibility and map the document if appropriate.",
         severity: "Medium",
         reviewStatus: "Open",
-        owner: "Noah Patel"
+        owner: "Noah Vale"
       }
     ]
   }

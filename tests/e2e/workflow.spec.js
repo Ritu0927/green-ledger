@@ -40,20 +40,20 @@ test("client cannot inherit a staff selection, navigate to another return or vie
     await page.goto(path);
     await expect(page.getByRole("heading", { name: "Client Workspace", exact: true })).toBeVisible();
     await expect(page.locator("main")).toContainText("Avery Stone");
-    await expect(page.locator("body")).not.toContainText(/Blue Cedar|June bank statement|Verify interest income|Review mortgage-interest mapping/);
+    await expect(page.locator("body")).not.toContainText(/Ochre Bay|June bank statement|Verify interest income|Review mortgage-interest mapping/);
   }
 });
 
 test("intake reveals conditional questions, persists progress and lists both employers", async ({ page }) => {
   await login(page, "avery");
   await button(page, "Continue survey").click();
-  const home = page.locator(".survey-question-card").filter({ hasText: "Did you own a home?" });
+  const home = page.locator(".survey-question-card").filter({ hasText: "Were you a homeowner at any point during the year?" });
   await button(home, "Yes").click();
-  await expect(page.getByText("Did you pay mortgage interest?")).toBeVisible();
+  await expect(page.getByText("Did any of your home loan payments include interest?")).toBeVisible();
   await page.reload();
   await button(page, "Continue survey").click();
   await button(home, "No").click();
-  await expect(page.getByText("Did you pay mortgage interest?")).toHaveCount(0);
+  await expect(page.getByText("Did any of your home loan payments include interest?")).toHaveCount(0);
   for (let step = 0; step < 2; step++) {
     for (const card of await page.locator(".survey-question-card").all()) await button(card, "No").click();
     await button(page, "Next").click();
@@ -65,7 +65,7 @@ test("intake reveals conditional questions, persists progress and lists both emp
 test("return link overrides the document filter and verification leaves a separate request", async ({ page }) => {
   await login(page, "noah");
   await link(page, "Documents").click();
-  await expect(page.locator(".workspace-main")).toContainText("Vanguard");
+  await expect(page.locator(".workspace-main")).toContainText("Larkspur Funds");
   await link(page, "Return Workspace").click();
   await button(page, "First Harbor Bank 1099-INT").click();
   await expect(page.locator(".workspace-main")).toContainText("First Harbor Bank");
@@ -79,7 +79,7 @@ test("return link overrides the document filter and verification leaves a separa
   await button(page, "Confirm request").click();
   await expect(button(alerts, "Request information")).toBeDisabled();
   await link(page, "Return Workspace").click();
-  await expect(page.locator(".source-evidence-panel")).toContainText("Verified by Noah Patel");
+  await expect(page.locator(".source-evidence-panel")).toContainText("Verified by Noah Vale");
   await switchTo(page, "avery");
   const requests = page.locator(".workflow-item").filter({ hasText: "Upload final 1099-INT" });
   await expect(requests).toHaveCount(1);
@@ -110,13 +110,13 @@ test("a batch processes two selected forms then opens the first exception", asyn
   await login(page, "noah");
   await link(page, "Documents").click();
   await page.getByLabel("Filter by attention status").selectOption({ label: "All Documents" });
-  for (const name of [/Horizon Mortgage/, /Metro University/]) await page.getByRole("checkbox", { name }).check();
+  for (const name of [/Millpond Mortgage/, /Alder Quay University/]) await page.getByRole("checkbox", { name }).check();
   const panel = page.locator(".workspace-main");
   await button(panel, "Analyze selected").click();
   await expect(panel).toContainText("2 documents processed");
   await expect(panel).toContainText("2 need review");
   await button(panel, "Review exceptions").click();
-  await expect(panel.getByRole("heading", { name: /Horizon Mortgage/ })).toBeVisible();
+  await expect(panel.getByRole("heading", { name: /Millpond Mortgage/ })).toBeVisible();
 });
 
 test("a reviewer resolves an escalation and the admin can inspect its history", async ({ page }) => {
@@ -128,7 +128,7 @@ test("a reviewer resolves an escalation and the admin can inspect its history", 
   await button(editor, "Escalate").click();
   await expect(page.getByText("Escalated", { exact: true }).first()).toBeVisible();
   await switchTo(page, "maya");
-  await page.locator("main input").fill("Vanguard");
+  await page.locator("main input").fill("Larkspur Funds");
   await button(page, "Complete review").click();
   await expect(page.locator(".data-table-row")).toHaveCount(0);
   await switchTo(page, "jordan");

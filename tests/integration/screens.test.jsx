@@ -93,6 +93,6 @@ it("uses the signed-in reviewer for verification and keeps the related evidence 
   fireEvent.click(within(row).getByRole("button", { name: "Verify field" }));
   await screen.findByText("Field verified.");
   fireEvent.click(screen.getByRole("link", { name: /Return Workspace/ }));
-  expect(await screen.findByText(/Verified by Maya Chen/)).toBeTruthy();
+  expect(await screen.findByText(/Verified by Maya Lind/)).toBeTruthy();
   expect(screen.getByText("1 unresolved")).toBeTruthy();
 });

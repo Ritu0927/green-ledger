@@ -2,26 +2,26 @@
   {
     "id": "personal-household",
     "title": "Personal and household",
-    "description": "Tell us about household changes that may affect this return.",
+    "description": "Start with your household, then check whether we need details about care arrangements.",
     "questions": [
       {
         "id": "addressChanged",
-        "label": "Did your home address change during the tax year?",
+        "label": "Did you change your home address at any point this year?",
         "type": "yes-no"
       },
       {
         "id": "maritalStatusChanged",
-        "label": "Did your marital status change?",
+        "label": "Did you marry, separate, divorce or experience another change in marital status this year?",
         "type": "yes-no"
       },
       {
         "id": "hasDependents",
-        "label": "Do you have any dependents?",
+        "label": "Is there anyone you consider a dependent for this year?",
         "type": "yes-no"
       },
       {
         "id": "dependentCount",
-        "label": "How many dependents do you have?",
+        "label": "How many people are you reporting as dependents?",
         "type": "single-select",
         "options": [
           "1",
@@ -34,12 +34,12 @@
       },
       {
         "id": "paidDependentCare",
-        "label": "Did you pay for child or dependent care?",
+        "label": "Did you cover any costs for child care or care for another dependent?",
         "type": "yes-no"
       },
       {
         "id": "dependentAddedRemoved",
-        "label": "Did you add or remove a dependent this year?",
+        "label": "Has anyone joined or left your list of dependents since last year?",
         "type": "yes-no",
         "when": [
           "hasDependents"
@@ -47,7 +47,7 @@
       },
       {
         "id": "hasCareProviderTaxId",
-        "label": "Do you have the care provider's name and tax ID?",
+        "label": "Do your care records include both the provider’s name and tax identification number?",
         "type": "yes-no",
         "when": [
           "paidDependentCare"
@@ -58,16 +58,16 @@
   {
     "id": "employment-income",
     "title": "Employment and income",
-    "description": "A short intake for jobs, contractor work, and other income sources.",
+    "description": "Include short-term jobs and payments you received after leaving a job.",
     "questions": [
       {
         "id": "workedForEmployers",
-        "label": "Did you work for one or more employers?",
+        "label": "Were you on an employer’s payroll at any point this year?",
         "type": "yes-no"
       },
       {
         "id": "employerCount",
-        "label": "How many employers did you have?",
+        "label": "How many separate employers paid you this year?",
         "type": "single-select",
         "options": [
           "1",
@@ -80,17 +80,17 @@
       },
       {
         "id": "contractorIncome",
-        "label": "Did you receive freelance or contractor income?",
+        "label": "Were you paid for independent projects or contract work?",
         "type": "yes-no"
       },
       {
         "id": "unemploymentIncome",
-        "label": "Did you receive unemployment compensation?",
+        "label": "Did you collect unemployment benefits during the year?",
         "type": "yes-no"
       },
       {
         "id": "retirementIncome",
-        "label": "Did you receive retirement or pension income?",
+        "label": "Did a pension or retirement plan pay you during the year?",
         "type": "yes-no"
       }
     ]
@@ -98,16 +98,16 @@
   {
     "id": "investments-banking",
     "title": "Investments and banking",
-    "description": "Let us know about interest, dividends, and investment activity.",
+    "description": "Check your account statements for earnings and sales during the year.",
     "questions": [
       {
         "id": "bankInterest",
-        "label": "Did you earn bank interest?",
+        "label": "Did any of your bank accounts earn interest this year?",
         "type": "yes-no"
       },
       {
         "id": "interestAccountCount",
-        "label": "How many banks or interest-bearing accounts did you have?",
+        "label": "How many interest-bearing accounts or banks should we expect statements from?",
         "type": "single-select",
         "options": [
           "1",
@@ -120,17 +120,17 @@
       },
       {
         "id": "dividends",
-        "label": "Did you receive dividends?",
+        "label": "Did any investments pay you dividends this year?",
         "type": "yes-no"
       },
       {
         "id": "soldInvestments",
-        "label": "Did you sell stocks, funds, cryptocurrency, or other investments?",
+        "label": "Did you sell investments such as shares, mutual funds or digital currency?",
         "type": "yes-no"
       },
       {
         "id": "foreignAccounts",
-        "label": "Did you hold any foreign financial accounts?",
+        "label": "Did you have a financial account outside the United States at any time this year?",
         "type": "yes-no"
       }
     ]
@@ -138,16 +138,16 @@
   {
     "id": "housing-education-deductions",
     "title": "Housing, education, and deductions",
-    "description": "Answer only the items that changed or apply this year.",
+    "description": "Tell us which spending records your preparer should expect.",
     "questions": [
       {
         "id": "ownedHome",
-        "label": "Did you own a home?",
+        "label": "Were you a homeowner at any point during the year?",
         "type": "yes-no"
       },
       {
         "id": "mortgageInterest",
-        "label": "Did you pay mortgage interest?",
+        "label": "Did any of your home loan payments include interest?",
         "type": "yes-no",
         "when": [
           "ownedHome"
@@ -155,17 +155,17 @@
       },
       {
         "id": "educationExpenses",
-        "label": "Did you pay tuition or education expenses?",
+        "label": "Did you cover tuition or other costs of education this year?",
         "type": "yes-no"
       },
       {
         "id": "charitableDonations",
-        "label": "Did you make charitable donations?",
+        "label": "Did you give money or property to a charity this year?",
         "type": "yes-no"
       },
       {
         "id": "medicalExpenses",
-        "label": "Did you have significant medical expenses?",
+        "label": "Were medical bills a major expense for you this year?",
         "type": "yes-no"
       }
     ]
@@ -173,16 +173,16 @@
   {
     "id": "business-other",
     "title": "Business and other situations",
-    "description": "A narrow check for business activity, 1099 income, and rental work.",
+    "description": "Include part-time business activity and property you rented to others.",
     "questions": [
       {
         "id": "operatedBusiness",
-        "label": "Did you operate a business?",
+        "label": "Did you run a business at any time this year?",
         "type": "yes-no"
       },
       {
         "id": "received1099Nec",
-        "label": "Did you receive 1099-NEC income?",
+        "label": "Did a payer report compensation to you on Form 1099-NEC?",
         "type": "yes-no",
         "when": [
           "contractorIncome",
@@ -191,7 +191,7 @@
       },
       {
         "id": "businessExpenses",
-        "label": "Did you have business expenses?",
+        "label": "Did you incur any costs to run your business?",
         "type": "yes-no",
         "when": [
           "contractorIncome",
@@ -200,7 +200,7 @@
       },
       {
         "id": "businessVehicle",
-        "label": "Did you use a vehicle for business?",
+        "label": "Did you drive a vehicle for business purposes?",
         "type": "yes-no",
         "when": [
           "operatedBusiness"
@@ -208,12 +208,12 @@
       },
       {
         "id": "rentalIncome",
-        "label": "Did you receive rental income?",
+        "label": "Did you collect rent from a tenant this year?",
         "type": "yes-no"
       },
       {
         "id": "businessRecordsReady",
-        "label": "Are income and expense records available?",
+        "label": "Do you have records of both the money you received and the costs you incurred?",
         "type": "yes-no",
         "when": [
           "operatedBusiness",

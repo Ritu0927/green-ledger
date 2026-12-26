@@ -9,3 +9,9 @@ document_intelligence/.ocr/bin/python -m document_intelligence.setup_ocr
 ```
 
 The setup utility retrieves and checks the configured model artifacts. The default worker path is relative to the project. Use the original configured environment if available. No model weights belong in the publication tree. The application requires no external document-processing service. This stack was exercised locally on macOS, with no portability claim for other platforms.
+
+### Distribution boundaries
+
+For a static preview, select only `site/` as the Vercel root, choose **Other** and leave the build command empty. Keep both HTML files together. The walkthrough and dashboard replay synthetic results locally. They do not need a database, model, credentials or environment variables.
+
+Use only the supplied fictional documents in the local application. The pinned Pillow version is affected by [GHSA-rr9w-vmjp-9cg9](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9). The application does not use the affected ImageMath operations. Check the advisory for a patched release before expanding input support.

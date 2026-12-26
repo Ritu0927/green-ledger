@@ -60,3 +60,9 @@ test-results/
 *.tar
 *.tar.gz
 *.tar.bz2
+
+# Isolated local verification environments
+/.audit/
+
+# Local release export without Git metadata
+/.publication/

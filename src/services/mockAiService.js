@@ -189,7 +189,7 @@ export async function createTaskFromInsight(insightId) {
   return wait(null);
 }
 
-export async function createInformationRequestDraft(alertId, actorName = "Noah Patel") {
+export async function createInformationRequestDraft(alertId, actorName = "Noah Vale") {
   const match = findAlertDefinition(alertId);
   if (!match) {
     return wait(null);
@@ -213,7 +213,7 @@ export async function createInformationRequestDraft(alertId, actorName = "Noah P
   });
 }
 
-export async function generateTaskFromAlert(alertId, kind = "reviewer-escalation", actorName = "Noah Patel") {
+export async function generateTaskFromAlert(alertId, kind = "reviewer-escalation", actorName = "Noah Vale") {
   const match = findAlertDefinition(alertId);
   if (!match) {
     return wait(null);
@@ -223,7 +223,7 @@ export async function generateTaskFromAlert(alertId, kind = "reviewer-escalation
   const title = kind === "reviewer-escalation"
     ? `Review escalated document issue: ${alert.title}`
     : `Review corrected extraction: ${alert.relatedField}`;
-  const owner = kind === "reviewer-escalation" ? "Maya Chen, CPA" : "Maya Chen, CPA";
+  const owner = kind === "reviewer-escalation" ? "Maya Lind, CPA" : "Maya Lind, CPA";
 
   return wait({
     id: `generated-task-${kind}-${alert.id}`,

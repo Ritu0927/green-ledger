@@ -64,9 +64,9 @@ it("distinguishes confidence from human verification and leaves the missing stat
   expect(payer.reviewStatus).not.toBe("Verified");
   expect(payer.verifiedBy).toBeUndefined();
   await run("verifyDocumentField", "doc-001", "interestIncome");
-  expect(bank().extractedFields[0]).toMatchObject({ reviewStatus: "Verified", verifiedBy: "Noah Patel", verifiedAt: expect.any(String) });
+  expect(bank().extractedFields[0]).toMatchObject({ reviewStatus: "Verified", verifiedBy: "Noah Vale", verifiedAt: expect.any(String) });
   expect(bank().insights.map(i => i.reviewStatus)).toEqual(["Resolved", "Open"]);
-  expect(state().mockData.auditEvents[0]).toMatchObject({ target: "doc-001", actor: "Noah Patel", fieldName: "interestIncome" });
+  expect(state().mockData.auditEvents[0]).toMatchObject({ target: "doc-001", actor: "Noah Vale", fieldName: "interestIncome" });
 });
 
 it("preserves the original extraction and both correction reasons", async () => {
@@ -127,7 +127,7 @@ it("only the assigned reviewer can close an escalation once", async () => {
   expect(await run("completeReviewerTask", "task-001")).toBeNull();
   await run("completeReviewerTask", task.id);
   expect(bank().insights.map(i => i.reviewStatus)).toEqual(["Resolved", "Open"]);
-  expect(state().mockData.auditEvents[0].actor).toBe("Maya Chen, CPA");
+  expect(state().mockData.auditEvents[0].actor).toBe("Maya Lind, CPA");
   expect(await run("completeReviewerTask", task.id)).toBeNull();
 });
 
@@ -145,7 +145,7 @@ it("does not clear a mapping decision simply because a high-confidence amount wa
   await run("runDocumentAnalysis", "doc-016");
   await run("verifyDocumentField", "doc-016", "mortgageInterest");
   const analysis = state().documentAnalyses["doc-016"];
-  expect(analysis.extractedFields[0].verifiedBy).toBe("Noah Patel");
+  expect(analysis.extractedFields[0].verifiedBy).toBe("Noah Vale");
   expect(analysis.insights[0].reviewStatus).toBe("Open");
 });
 
@@ -191,7 +191,7 @@ it("requires an explicit decision even at the high-confidence boundary", async (
   expect(field()).toMatchObject({ confidence: 0.9, reviewStatus: "High confidence" });
   expect(field().verifiedBy).toBeUndefined();
   await run("verifyDocumentField", "doc-020", "scholarships");
-  expect(field()).toMatchObject({ confidence: 0.9, reviewStatus: "Verified", verifiedBy: "Noah Patel" });
+  expect(field()).toMatchObject({ confidence: 0.9, reviewStatus: "Verified", verifiedBy: "Noah Vale" });
   expect(state().documentAnalyses["doc-020"].insights[0].reviewStatus).toBe("Open");
 });
 

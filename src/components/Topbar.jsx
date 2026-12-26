@@ -46,7 +46,7 @@ export function Topbar() {
     },
     {
       id: "notif-002",
-      title: "Summit Bridge Advisors is ready for review",
+      title: "Copperleaf Advisors is ready for review",
       context: "The preparer marked the return complete and moved it to reviewer queue.",
       time: "28 min ago",
       unread: true,
@@ -57,7 +57,7 @@ export function Topbar() {
     {
       id: "notif-003",
       title: "A return deadline is approaching",
-      context: "Jasper Cole's Form 1040 is due on August 3, 2026.",
+      context: "Emery Shaw's Form 1040 is due on August 3, 2026.",
       time: "1 hr ago",
       unread: false,
       clientId: "client-011",

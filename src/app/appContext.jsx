@@ -1165,7 +1165,7 @@ export function AppProvider({ children }) {
         returnOverride: {
           ...(current[relatedReturnId]?.returnOverride ?? {}),
           status: "In Preparation",
-          owner: activeClient.preparer ?? "Noah Patel",
+          owner: activeClient.preparer ?? "Noah Vale",
           nextAction: `Review newly uploaded evidence for ${document?.label ?? workflowItem.title}.`
         }
       }
@@ -1245,7 +1245,7 @@ export function AppProvider({ children }) {
             documentId: document.id,
             documentLabel: document.label,
             issue: `${document.documentType} processing failed`,
-            owner: client?.preparer ?? "Noah Patel",
+            owner: client?.preparer ?? "Noah Vale",
             status: "Needs Review",
             dueDate: targetReturn?.dueDate ?? null,
             relatedReturnSection: document.relatedSection,
@@ -1267,7 +1267,7 @@ export function AppProvider({ children }) {
               documentId: document.id,
               documentLabel: document.label,
               issue: alert.title,
-              owner: alert.owner ?? client?.preparer ?? "Noah Patel",
+              owner: alert.owner ?? client?.preparer ?? "Noah Vale",
               status: alert.reviewStatus,
               dueDate: targetReturn?.dueDate ?? null,
               relatedReturnSection: document.relatedSection,
