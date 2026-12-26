@@ -3,11 +3,36 @@
 
 Green Ledger helps a tax preparation team trace a draft amount to the exact boxes on submitted statements. It connects client intake, PDF extraction, duplicate detection and professional review in one local application.
 
-**[Live Interactive Demo](https://green-ledger-pi.vercel.app/)** · **[Live Evaluation Dashboard](https://green-ledger-pi.vercel.app/evaluation.html)** · [Product gallery](docs/portfolio/gallery.md) · [Engineering case study](docs/portfolio/case-study.md) · [Independent evaluation](docs/evaluation/results.md) · [Run locally](#run-locally)
+**[Open the interactive sandbox](https://green-ledger-pi.vercel.app/)** · [Take a guided tour](https://green-ledger-pi.vercel.app/tour.html) · **[Live Evaluation Dashboard](https://green-ledger-pi.vercel.app/evaluation.html)** · [Product gallery](docs/portfolio/gallery.md) · [Engineering case study](docs/portfolio/case-study.md) · [Independent evaluation](docs/evaluation/results.md) · [Run locally](#run-locally)
 
-**Three minutes, no login.** Inspect six fictional submissions, select a source field and investigate a **$202.00 interest discrepancy**. The demo replays precomputed synthetic results, including a saved Copilot response. For offline use, save [index.html](site/index.html) and [evaluation.html](site/evaluation.html) together and open `index.html`.
+**Try one return from three perspectives.** Start as the taxpayer, then switch roles in the same tab to see how a corrected statement changes Avery Stone’s interest income. No account or installation required. Use fictional data only.
 
-[Product Walkthrough](#product-walkthrough) · [Architecture](#how-it-works) · [Copilot and evidence lineage](#copilot-and-evidence-lineage)
+[Product walkthrough](#product-walkthrough) · [Architecture](#how-it-works) · [Copilot and evidence lineage](#copilot-and-evidence-lineage)
+
+## Inside the sandbox
+
+1. **Taxpayer** — Answer the conditional intake, submit bundled PDF statements and respond to requests.
+2. **Tax preparer** — Check machine readings against highlighted source boxes, save a correction, exclude a repeated W-2 and investigate a **$202.00 interest discrepancy**.
+3. **Senior reviewer** — Inspect the decision history, request changes or approve eligible work. Switch back to the taxpayer for confirmation and the preparer for simulated handoff.
+
+The sandbox uses saved extraction results and a rule-based Copilot. Changes stay in the browser tab. Role switching simulates permissions. No tax return is filed.
+
+![Tax preparer dashboard with assigned returns and open work](docs/portfolio/sandbox/preparer.png)
+
+<details>
+<summary>Explore the taxpayer, evidence, reconciliation and reviewer screens</summary>
+
+![Taxpayer checklist and sample document submission](docs/portfolio/sandbox/taxpayer.png)
+
+![Editable statement review with a highlighted source amount](docs/portfolio/sandbox/evidence.png)
+
+![Draft comparison with duplicate and superseded evidence](docs/portfolio/sandbox/reconciliation.png)
+
+![Senior reviewer queue with cases ready for review](docs/portfolio/sandbox/reviewer.png)
+
+</details>
+
+[Sandbox setup and workflow guide](docs/portfolio/sandbox.md) · [Full local application](#run-locally) with authentication, private storage, live extraction and local inference. For the offline guided tour, save [index.html](site/index.html) and [evaluation.html](site/evaluation.html) together and open `index.html`.
 
 ## Why the workflow matters
 

@@ -66,3 +66,5 @@ test-results/
 
 # Local release export without Git metadata
 /.publication/
+
+/dist-sandbox/

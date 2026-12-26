@@ -1,3 +1,4 @@
+import { StaffNote } from "./StaffNote";
 import React, { useState, useEffect, useRef } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { api, pending, money, cents, actor } from "./api";
@@ -445,6 +446,7 @@ function Review({ d, target }) {
           {d.form} · {d.issuer || d.name}
         </h2>
         <b>{status(d)}</b>
+        {!client && <StaffNote key={d.id} target={{ document: d.id }} />}
       </div>
       <div className={client ? "" : "split"}>
         <Preview {...{ d, fields, current, pick }} />
@@ -570,6 +572,7 @@ function Decision({ o, data, historical, onSave }) {
     <div className="notice stack">
       <div className="between">
         <b>{pretty(o)}</b>
+        <StaffNote key={o.observation_id} target={{ observation: o.observation_id }} />
         <span>
           {o.detected_label} · {o.extraction_method}
         </span>

@@ -127,11 +127,16 @@ export function Intake() {
 }
 function Questions({ initial, root, complete }) {
   const { refresh, v } = useWork();
+  const m = useMutation();
+  return <IntakeForm {...{initial, root, complete, refresh, v, m}} />;
+}
+
+export function IntakeForm({initial, root, complete, refresh, v, m, onDirty}) {
   const [answers, setAnswers] = useState(initial.answers || {}),
     [section, go] = useState(initial.section || 0),
     [revision, setRevision] = useState(initial.revision || 0),
     [dirty, mark] = useState(false);
-  const m = useMutation();
+  useEffect(() => { onDirty?.(dirty); }, [dirty, onDirty]);
   const current = sections[section],
     visible = sections.flatMap((s) => getVisibleQuestions(s, answers)),
     answered = visible.filter((q) => answers[q.id]).length;

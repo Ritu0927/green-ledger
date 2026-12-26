@@ -14,7 +14,9 @@
     "test:unit": "vitest run tests/unit",
     "test:integration": "vitest run tests/integration",
     "test:e2e": "playwright test",
-    "coverage": "vitest run --coverage"
+    "coverage": "vitest run --coverage",
+    "build:sandbox": "vite build --config sandbox.config.js",
+    "test:sandbox": "playwright test --config sandbox.playwright.js"
   },
   "dependencies": {
     "react": "^18.3.1",

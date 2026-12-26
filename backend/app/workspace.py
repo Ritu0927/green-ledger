@@ -273,3 +273,28 @@ def blockers(db, row, view, s, r):
         ),
     }
     return [k for k, v in checks.items() if v]
+
+
+class StaffNote(Change):
+    document: str | None = None
+    observation: str | None = None
+    task: str | None = None
+
+
+@router.post("/engagements/{id}/notes")
+def staff_note(id: str, data: StaffNote, u: User, db: DB, key: Key) -> dict:
+    row = access(db, u, id, STAFF, True)
+
+    def apply():
+        check(row.revision, data.revision)
+        target = id
+        for table, ref in [(t.docs, data.document), (t.obs, data.observation), (t.tasks, data.task)]:
+            if ref is None:
+                continue
+            if target != id or resource(db, u, table, ref).eng != id:
+                raise HTTPException(422, "Select one item in this engagement")
+            target = ref
+        record(db, id, u.id, "Reviewer comment" if u.role == "reviewer" else "Internal note", target, data.reason)
+        return {"saved": True}
+
+    return once(db, u, key, ["staff-note", id, data], apply)

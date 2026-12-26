@@ -489,3 +489,26 @@ def test_rollback_and_replay(firm):
     with Session(engine) as db:
         ledger = book(db, key)
         assert ledger.at(0).revision == 0 and ledger.at().revision == 1
+
+
+def test_private_notes(firm):
+    e = eng(firm)
+    staff, client = login(firm, "prep"), login(firm)
+    data = {"revision": 0, "reason": "Compare internal records"}
+    for role in [client, login(firm, "admin"), login(firm, "spare")]:
+        assert role.post(e + "/notes", headers={"Idempotency-Key":t.uid()},json=data).status_code in (403,404)
+    for _ in range(2):
+        assert write(staff, e + "/notes", key="note-operation-123",json=data)["saved"]
+    history = login(firm,"review").get(e+"/timeline").json()
+    assert sum(x["detail"]==data["reason"] for x in history)==1
+    assert client.get(e+"/timeline").status_code in (403,404)
+    assert data["reason"] not in client.get(e+"/workspace").text
+    write(staff,e+"/notes",409,json=dict(data,revision=25))
+
+    doc = upload(client, e, NATIVE[0])
+    rev = staff.get(e + "/workspace").json()["revision"]
+    note = dict(data, revision=rev, document=doc)
+    write(staff, e + "/notes", json=note)
+    assert any(x["kind"] == "Internal note" and x["target"] == doc
+               for x in staff.get(e + "/timeline").json())
+    write(staff, e + "/notes", 404, json=dict(note, document=t.uid()))

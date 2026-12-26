@@ -1,0 +1,1082 @@
+{
+  "records": [
+    {
+      "key": "7ad872f1",
+      "fields": {
+        "tax_year": {
+          "raw": "2025",
+          "value": 2025,
+          "box": [
+            46.0,
+            365.069,
+            74.912,
+            379.577
+          ],
+          "label": "Calendar year"
+        },
+        "issuer_name": {
+          "raw": "Acme Technologies",
+          "value": "Acme Technologies",
+          "box": [
+            46.0,
+            203.926,
+            160.153,
+            218.434
+          ],
+          "label": "c Employer's name"
+        },
+        "issuer_id": {
+          "raw": "TEST-I-C93FFBF74A",
+          "value": "TEST-I-C93FFBF74A",
+          "box": [
+            322.0,
+            203.926,
+            446.982,
+            218.434
+          ],
+          "label": "b Employer identification number"
+        },
+        "recipient": {
+          "raw": "Avery Stone",
+          "value": "Avery Stone",
+          "box": [
+            46.0,
+            284.498,
+            116.811,
+            299.006
+          ],
+          "label": "e Employee's name"
+        },
+        "recipient_id": {
+          "raw": "TEST-P-2249491199",
+          "value": "TEST-P-2249491199",
+          "box": [
+            322.0,
+            284.498,
+            444.837,
+            299.006
+          ],
+          "label": "a Employee's social security number"
+        },
+        "wages": {
+          "raw": "$89,400.00",
+          "value": 8940000,
+          "box": [
+            322.0,
+            365.069,
+            387.052,
+            379.577
+          ],
+          "label": "1 Wages, tips, other compensation"
+        },
+        "federal": {
+          "raw": "$1,636.29",
+          "value": 163629,
+          "box": [
+            46.0,
+            445.641,
+            103.824,
+            460.149
+          ],
+          "label": "2 Federal income tax withheld"
+        },
+        "ss_wages": {
+          "raw": "$89,400.00",
+          "value": 8940000,
+          "box": [
+            322.0,
+            445.641,
+            387.052,
+            460.149
+          ],
+          "label": "3 Social security wages"
+        },
+        "ss_tax": {
+          "raw": "$5,542.80",
+          "value": 554280,
+          "box": [
+            46.0,
+            526.212,
+            103.824,
+            540.72
+          ],
+          "label": "4 Social security tax withheld"
+        },
+        "medicare_wages": {
+          "raw": "$89,400.00",
+          "value": 8940000,
+          "box": [
+            322.0,
+            526.212,
+            387.052,
+            540.72
+          ],
+          "label": "5 Medicare wages and tips"
+        },
+        "medicare_tax": {
+          "raw": "$1,296.30",
+          "value": 129630,
+          "box": [
+            46.0,
+            606.784,
+            103.824,
+            621.292
+          ],
+          "label": "6 Medicare tax withheld"
+        },
+        "code": {
+          "raw": "DD",
+          "value": "DD",
+          "box": [
+            322.0,
+            606.784,
+            340.772,
+            621.292
+          ],
+          "label": "12a Code"
+        },
+        "code_amount": {
+          "raw": "$641.00",
+          "value": 64100,
+          "box": [
+            46.0,
+            687.355,
+            92.982,
+            701.863
+          ],
+          "label": "12a Amount"
+        }
+      },
+      "main": "wages",
+      "size": [
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "key": "f7918b2e",
+      "fields": {
+        "tax_year": {
+          "raw": "2025",
+          "value": 2025,
+          "box": [
+            46.0,
+            365.069,
+            74.912,
+            379.577
+          ],
+          "label": "Calendar year"
+        },
+        "issuer_name": {
+          "raw": "Acme Technologies",
+          "value": "Acme Technologies",
+          "box": [
+            46.0,
+            203.926,
+            160.153,
+            218.434
+          ],
+          "label": "c Employer's name"
+        },
+        "issuer_id": {
+          "raw": "TEST-I-C93FFBF74A",
+          "value": "TEST-I-C93FFBF74A",
+          "box": [
+            322.0,
+            203.926,
+            446.982,
+            218.434
+          ],
+          "label": "b Employer identification number"
+        },
+        "recipient": {
+          "raw": "Avery Stone",
+          "value": "Avery Stone",
+          "box": [
+            46.0,
+            284.498,
+            116.811,
+            299.006
+          ],
+          "label": "e Employee's name"
+        },
+        "recipient_id": {
+          "raw": "TEST-P-2249491199",
+          "value": "TEST-P-2249491199",
+          "box": [
+            322.0,
+            284.498,
+            444.837,
+            299.006
+          ],
+          "label": "a Employee's social security number"
+        },
+        "wages": {
+          "raw": "$89,400.00",
+          "value": 8940000,
+          "box": [
+            322.0,
+            365.069,
+            387.052,
+            379.577
+          ],
+          "label": "1 Wages, tips, other compensation"
+        },
+        "federal": {
+          "raw": "$1,636.29",
+          "value": 163629,
+          "box": [
+            46.0,
+            445.641,
+            103.824,
+            460.149
+          ],
+          "label": "2 Federal income tax withheld"
+        },
+        "ss_wages": {
+          "raw": "$89,400.00",
+          "value": 8940000,
+          "box": [
+            322.0,
+            445.641,
+            387.052,
+            460.149
+          ],
+          "label": "3 Social security wages"
+        },
+        "ss_tax": {
+          "raw": "$5,542.80",
+          "value": 554280,
+          "box": [
+            46.0,
+            526.212,
+            103.824,
+            540.72
+          ],
+          "label": "4 Social security tax withheld"
+        },
+        "medicare_wages": {
+          "raw": "$89,400.00",
+          "value": 8940000,
+          "box": [
+            322.0,
+            526.212,
+            387.052,
+            540.72
+          ],
+          "label": "5 Medicare wages and tips"
+        },
+        "medicare_tax": {
+          "raw": "$1,296.30",
+          "value": 129630,
+          "box": [
+            46.0,
+            606.784,
+            103.824,
+            621.292
+          ],
+          "label": "6 Medicare tax withheld"
+        },
+        "code": {
+          "raw": "DD",
+          "value": "DD",
+          "box": [
+            322.0,
+            606.784,
+            340.772,
+            621.292
+          ],
+          "label": "12a Code"
+        },
+        "code_amount": {
+          "raw": "$641.00",
+          "value": 64100,
+          "box": [
+            46.0,
+            687.355,
+            92.982,
+            701.863
+          ],
+          "label": "12a Amount"
+        }
+      },
+      "main": "wages",
+      "size": [
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "key": "0ed35dc8",
+      "fields": {
+        "tax_year": {
+          "raw": "2025",
+          "value": 2025,
+          "box": [
+            46.0,
+            365.069,
+            74.912,
+            379.577
+          ],
+          "label": "Calendar year"
+        },
+        "issuer_name": {
+          "raw": "Northstar Consulting",
+          "value": "Northstar Consulting",
+          "box": [
+            46.0,
+            203.926,
+            164.482,
+            218.434
+          ],
+          "label": "c Employer's name"
+        },
+        "issuer_id": {
+          "raw": "TEST-I-6513291F89",
+          "value": "TEST-I-6513291F89",
+          "box": [
+            322.0,
+            203.926,
+            440.495,
+            218.434
+          ],
+          "label": "b Employer identification number"
+        },
+        "recipient": {
+          "raw": "Avery Stone",
+          "value": "Avery Stone",
+          "box": [
+            46.0,
+            284.498,
+            116.811,
+            299.006
+          ],
+          "label": "e Employee's name"
+        },
+        "recipient_id": {
+          "raw": "TEST-P-2249491199",
+          "value": "TEST-P-2249491199",
+          "box": [
+            322.0,
+            284.498,
+            444.837,
+            299.006
+          ],
+          "label": "a Employee's social security number"
+        },
+        "wages": {
+          "raw": "$35,200.00",
+          "value": 3520000,
+          "box": [
+            322.0,
+            365.069,
+            387.052,
+            379.577
+          ],
+          "label": "1 Wages, tips, other compensation"
+        },
+        "federal": {
+          "raw": "$3,015.32",
+          "value": 301532,
+          "box": [
+            46.0,
+            445.641,
+            103.824,
+            460.149
+          ],
+          "label": "2 Federal income tax withheld"
+        },
+        "ss_wages": {
+          "raw": "$35,200.00",
+          "value": 3520000,
+          "box": [
+            322.0,
+            445.641,
+            387.052,
+            460.149
+          ],
+          "label": "3 Social security wages"
+        },
+        "ss_tax": {
+          "raw": "$2,182.40",
+          "value": 218240,
+          "box": [
+            46.0,
+            526.212,
+            103.824,
+            540.72
+          ],
+          "label": "4 Social security tax withheld"
+        },
+        "medicare_wages": {
+          "raw": "$35,200.00",
+          "value": 3520000,
+          "box": [
+            322.0,
+            526.212,
+            387.052,
+            540.72
+          ],
+          "label": "5 Medicare wages and tips"
+        },
+        "medicare_tax": {
+          "raw": "$510.40",
+          "value": 51040,
+          "box": [
+            46.0,
+            606.784,
+            92.982,
+            621.292
+          ],
+          "label": "6 Medicare tax withheld"
+        },
+        "code": {
+          "raw": "DD",
+          "value": "DD",
+          "box": [
+            322.0,
+            606.784,
+            340.772,
+            621.292
+          ],
+          "label": "12a Code"
+        },
+        "code_amount": {
+          "raw": "$553.00",
+          "value": 55300,
+          "box": [
+            46.0,
+            687.355,
+            92.982,
+            701.863
+          ],
+          "label": "12a Amount"
+        }
+      },
+      "main": "wages",
+      "size": [
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "key": "9ad79582",
+      "fields": {
+        "tax_year": {
+          "raw": "2025",
+          "value": 2025,
+          "box": [
+            527.0,
+            376.352,
+            554.0,
+            391.283
+          ],
+          "label": "Calendar year"
+        },
+        "issuer_name": {
+          "raw": "First Harbor Bank",
+          "value": "First Harbor Bank",
+          "box": [
+            455.76,
+            180.352,
+            554.081,
+            195.283
+          ],
+          "label": "Payer's name"
+        },
+        "issuer_id": {
+          "raw": "TEST-I-6C7DBABF0B",
+          "value": "TEST-I-6C7DBABF0B",
+          "box": [
+            424.994,
+            229.352,
+            554.0,
+            244.283
+          ],
+          "label": "Payer's TIN"
+        },
+        "recipient": {
+          "raw": "Avery Stone",
+          "value": "Avery Stone",
+          "box": [
+            486.135,
+            278.352,
+            554.0,
+            293.283
+          ],
+          "label": "Recipient's name"
+        },
+        "recipient_id": {
+          "raw": "TEST-P-2249491199",
+          "value": "TEST-P-2249491199",
+          "box": [
+            437.751,
+            327.352,
+            554.0,
+            342.283
+          ],
+          "label": "Recipient's TIN"
+        },
+        "account": {
+          "raw": "DEMO-XX-C9ECC64",
+          "value": "DEMO-XX-C9ECC64",
+          "box": [
+            430.259,
+            425.352,
+            554.0,
+            440.283
+          ],
+          "label": "Account number"
+        },
+        "interest": {
+          "raw": "1284.12",
+          "value": 128412,
+          "box": [
+            510.125,
+            474.352,
+            554.0,
+            489.283
+          ],
+          "label": "1 Interest income"
+        },
+        "penalty": {
+          "raw": "0.00",
+          "value": 0,
+          "box": [
+            530.375,
+            523.352,
+            554.0,
+            538.283
+          ],
+          "label": "2 Early withdrawal penalty"
+        },
+        "federal": {
+          "raw": "308.19",
+          "value": 30819,
+          "box": [
+            516.875,
+            572.352,
+            554.0,
+            587.283
+          ],
+          "label": "4 Federal income tax withheld"
+        }
+      },
+      "main": "interest",
+      "size": [
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "key": "4b86b71c",
+      "fields": {
+        "tax_year": {
+          "raw": "2025",
+          "value": 2025,
+          "box": [
+            46.0,
+            401.595,
+            74.912,
+            416.103
+          ],
+          "label": "Calendar year"
+        },
+        "issuer_name": {
+          "raw": "First Harbor Savings",
+          "value": "First Harbor Savings",
+          "box": [
+            46.0,
+            213.595,
+            164.469,
+            228.103
+          ],
+          "label": "Payer's name"
+        },
+        "issuer_id": {
+          "raw": "TEST-I-FD2B20CFB1",
+          "value": "TEST-I-FD2B20CFB1",
+          "box": [
+            322.0,
+            213.595,
+            448.412,
+            228.103
+          ],
+          "label": "Payer's TIN"
+        },
+        "recipient": {
+          "raw": "Avery Stone",
+          "value": "Avery Stone",
+          "box": [
+            46.0,
+            307.595,
+            116.811,
+            322.103
+          ],
+          "label": "Recipient's name"
+        },
+        "recipient_id": {
+          "raw": "TEST-P-2249491199",
+          "value": "TEST-P-2249491199",
+          "box": [
+            322.0,
+            307.595,
+            444.837,
+            322.103
+          ],
+          "label": "Recipient's TIN"
+        },
+        "account": {
+          "raw": "DEMO-XX-1ED2BEF",
+          "value": "DEMO-XX-1ED2BEF",
+          "box": [
+            322.0,
+            401.595,
+            444.798,
+            416.103
+          ],
+          "label": "Account number"
+        },
+        "interest": {
+          "raw": "$214.49",
+          "value": 21449,
+          "box": [
+            46.0,
+            495.595,
+            92.982,
+            510.103
+          ],
+          "label": "1 Interest income"
+        },
+        "penalty": {
+          "raw": "$0.00",
+          "value": 0,
+          "box": [
+            322.0,
+            495.595,
+            354.526,
+            510.103
+          ],
+          "label": "2 Early withdrawal penalty"
+        },
+        "exempt": {
+          "raw": "$87.05",
+          "value": 8705,
+          "box": [
+            322.0,
+            589.595,
+            361.754,
+            604.103
+          ],
+          "label": "8 Tax-exempt interest"
+        }
+      },
+      "main": "interest",
+      "size": [
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "key": "9836ec1a",
+      "fields": {
+        "tax_year": {
+          "raw": "2025",
+          "value": 2025,
+          "box": [
+            46.0,
+            401.595,
+            74.912,
+            416.103
+          ],
+          "label": "Calendar year"
+        },
+        "issuer_name": {
+          "raw": "First Harbor Savings",
+          "value": "First Harbor Savings",
+          "box": [
+            46.0,
+            213.595,
+            164.469,
+            228.103
+          ],
+          "label": "Payer's name"
+        },
+        "issuer_id": {
+          "raw": "TEST-I-FD2B20CFB1",
+          "value": "TEST-I-FD2B20CFB1",
+          "box": [
+            322.0,
+            213.595,
+            448.412,
+            228.103
+          ],
+          "label": "Payer's TIN"
+        },
+        "recipient": {
+          "raw": "Avery Stone",
+          "value": "Avery Stone",
+          "box": [
+            46.0,
+            307.595,
+            116.811,
+            322.103
+          ],
+          "label": "Recipient's name"
+        },
+        "recipient_id": {
+          "raw": "TEST-P-2249491199",
+          "value": "TEST-P-2249491199",
+          "box": [
+            322.0,
+            307.595,
+            444.837,
+            322.103
+          ],
+          "label": "Recipient's TIN"
+        },
+        "account": {
+          "raw": "DEMO-XX-1ED2BEF",
+          "value": "DEMO-XX-1ED2BEF",
+          "box": [
+            322.0,
+            401.595,
+            444.798,
+            416.103
+          ],
+          "label": "Account number"
+        },
+        "interest": {
+          "raw": "$416.49",
+          "value": 41649,
+          "box": [
+            46.0,
+            495.595,
+            92.982,
+            510.103
+          ],
+          "label": "1 Interest income"
+        },
+        "penalty": {
+          "raw": "$0.00",
+          "value": 0,
+          "box": [
+            322.0,
+            495.595,
+            354.526,
+            510.103
+          ],
+          "label": "2 Early withdrawal penalty"
+        },
+        "exempt": {
+          "raw": "$87.05",
+          "value": 8705,
+          "box": [
+            322.0,
+            589.595,
+            361.754,
+            604.103
+          ],
+          "label": "8 Tax-exempt interest"
+        }
+      },
+      "main": "interest",
+      "size": [
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "key": "4764837f",
+      "fields": {
+        "tax_year": {
+          "raw": "2025",
+          "value": 2025,
+          "box": [
+            46.0,
+            365.069,
+            74.912,
+            379.577
+          ],
+          "label": "Calendar year"
+        },
+        "issuer_name": {
+          "raw": "Cedar Works Test 00",
+          "value": "Cedar Works Test 00",
+          "box": [
+            46.0,
+            203.926,
+            168.811,
+            218.434
+          ],
+          "label": "c Employer's name"
+        },
+        "issuer_id": {
+          "raw": "TEST-I-EAC841F978",
+          "value": "TEST-I-EAC841F978",
+          "box": [
+            322.0,
+            203.926,
+            445.539,
+            218.434
+          ],
+          "label": "b Employer identification number"
+        },
+        "recipient": {
+          "raw": "Sky Sample-F16248",
+          "value": "Sky Sample-F16248",
+          "box": [
+            46.0,
+            284.498,
+            163.767,
+            299.006
+          ],
+          "label": "e Employee's name"
+        },
+        "recipient_id": {
+          "raw": "TEST-P-F162483F7F",
+          "value": "TEST-P-F162483F7F",
+          "box": [
+            322.0,
+            284.498,
+            446.982,
+            299.006
+          ],
+          "label": "a Employee's social security number"
+        },
+        "wages": {
+          "raw": "$74,600.00",
+          "value": 7460000,
+          "box": [
+            322.0,
+            365.069,
+            387.052,
+            379.577
+          ],
+          "label": "1 Wages, tips, other compensation"
+        },
+        "federal": {
+          "raw": "$1,636.29",
+          "value": 163629,
+          "box": [
+            46.0,
+            445.641,
+            103.824,
+            460.149
+          ],
+          "label": "2 Federal income tax withheld"
+        },
+        "ss_wages": {
+          "raw": "$74,600.00",
+          "value": 7460000,
+          "box": [
+            322.0,
+            445.641,
+            387.052,
+            460.149
+          ],
+          "label": "3 Social security wages"
+        },
+        "ss_tax": {
+          "raw": "$4,625.20",
+          "value": 462520,
+          "box": [
+            46.0,
+            526.212,
+            103.824,
+            540.72
+          ],
+          "label": "4 Social security tax withheld"
+        },
+        "medicare_wages": {
+          "raw": "$74,600.00",
+          "value": 7460000,
+          "box": [
+            322.0,
+            526.212,
+            387.052,
+            540.72
+          ],
+          "label": "5 Medicare wages and tips"
+        },
+        "medicare_tax": {
+          "raw": "$1,081.70",
+          "value": 108170,
+          "box": [
+            46.0,
+            606.784,
+            103.824,
+            621.292
+          ],
+          "label": "6 Medicare tax withheld"
+        },
+        "code": {
+          "raw": "DD",
+          "value": "DD",
+          "box": [
+            322.0,
+            606.784,
+            340.772,
+            621.292
+          ],
+          "label": "12a Code"
+        },
+        "code_amount": {
+          "raw": "$641.00",
+          "value": 64100,
+          "box": [
+            46.0,
+            687.355,
+            92.982,
+            701.863
+          ],
+          "label": "12a Amount"
+        }
+      },
+      "main": "wages",
+      "size": [
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "key": "c8336441",
+      "fields": {
+        "tax_year": {
+          "raw": "2025",
+          "value": 2025,
+          "box": [
+            527.0,
+            376.352,
+            554.0,
+            391.283
+          ],
+          "label": "Calendar year"
+        },
+        "issuer_name": {
+          "raw": "Cove Banks Test 01",
+          "value": "Cove Banks Test 01",
+          "box": [
+            444.879,
+            180.352,
+            554.0,
+            195.283
+          ],
+          "label": "Payer's name"
+        },
+        "issuer_id": {
+          "raw": "TEST-I-B75A06C53A",
+          "value": "TEST-I-B75A06C53A",
+          "box": [
+            430.259,
+            229.352,
+            554.0,
+            244.283
+          ],
+          "label": "Payer's TIN"
+        },
+        "recipient": {
+          "raw": "Robin Sample-82EBBE",
+          "value": "Robin Sample-82EBBE",
+          "box": [
+            424.616,
+            278.352,
+            554.0,
+            293.283
+          ],
+          "label": "Recipient's name"
+        },
+        "recipient_id": {
+          "raw": "TEST-P-82EBBE378B",
+          "value": "TEST-P-82EBBE378B",
+          "box": [
+            427.991,
+            327.352,
+            554.0,
+            342.283
+          ],
+          "label": "Recipient's TIN"
+        },
+        "account": {
+          "raw": "DEMO-XX-8A7EFD8",
+          "value": "DEMO-XX-8A7EFD8",
+          "box": [
+            430.272,
+            425.352,
+            554.0,
+            440.283
+          ],
+          "label": "Account number"
+        },
+        "interest": {
+          "raw": "1217.38",
+          "value": 121738,
+          "box": [
+            510.125,
+            474.352,
+            554.0,
+            489.283
+          ],
+          "label": "1 Interest income"
+        },
+        "exempt": {
+          "raw": "87.05",
+          "value": 8705,
+          "box": [
+            523.625,
+            621.352,
+            554.0,
+            636.283
+          ],
+          "label": "8 Tax-exempt interest"
+        }
+      },
+      "main": "interest",
+      "size": [
+        612.0,
+        792.0
+      ]
+    }
+  ],
+  "draft": 149861,
+  "answer": {
+    "facts": [
+      "First Harbor Savings \u00b7 superseded \u00b7 excluded from totals. marked copy and aligned identity",
+      "The draft and the included evidence differ. The replacement counts once. The earlier statement is excluded. The draft\u2019s original basis is unconfirmed."
+    ],
+    "totals": [
+      {
+        "line": "2b",
+        "draft": 149861,
+        "status": "MISMATCH",
+        "evidence": 170061,
+        "difference": 20200
+      }
+    ],
+    "step": "Check the draft against the replacement and excluded versions.",
+    "title": "Evidence compared with the independent draft",
+    "sources": [
+      {
+        "label": "First Harbor Savings \u00b7 1099-INT",
+        "state": "excluded \u00b7 superseded",
+        "value": 21449,
+        "field": "interest",
+        "page": 1
+      },
+      {
+        "label": "FIRST HARBOR SAVINGS \u00b7 1099-INT",
+        "state": "included \u00b7 accepted",
+        "value": 41649,
+        "field": "interest",
+        "page": 1
+      },
+      {
+        "label": "First Harbor Bank \u00b7 1099-INT",
+        "state": "included \u00b7 machine proposal",
+        "value": 128412,
+        "field": "interest",
+        "page": 1
+      }
+    ]
+  }
+}

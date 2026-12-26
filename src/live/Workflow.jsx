@@ -1,3 +1,4 @@
+import { StaffNote } from "./StaffNote";
 import React, { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { money, cents, lines, actor } from "./api";
@@ -295,6 +296,7 @@ function Issue({ t }) {
           {source?.issuer || lines[info.evidence[0]]} · {info.role} · {t.status}
         </span>
       </summary>
+      <StaffNote target={{ task: t.id }} />
       <div className="stack notice">
         <p>
           {code === "X22"
@@ -492,6 +494,7 @@ export function Timeline() {
     <section className="panel stack">
       <div className="between">
         <h2>Audit timeline</h2>
+        <StaffNote />
         <input
           aria-label="Filter timeline"
           placeholder="Event or actor"
