@@ -3,9 +3,9 @@
 
 Green Ledger helps a tax preparation team trace a draft amount to the exact boxes on submitted statements. It connects client intake, PDF extraction, duplicate detection and professional review in one local application.
 
-**[Start the interactive walkthrough](site/index.html)** · [Product gallery](docs/portfolio/gallery.md) · [Engineering case study](docs/portfolio/case-study.md) · [Independent evaluation](docs/evaluation/results.md) · [Run locally](#run-locally)
+**[Live Interactive Demo](https://green-ledger-pi.vercel.app/)** · **[Live Evaluation Dashboard](https://green-ledger-pi.vercel.app/evaluation.html)** · [Product gallery](docs/portfolio/gallery.md) · [Engineering case study](docs/portfolio/case-study.md) · [Independent evaluation](docs/evaluation/results.md) · [Run locally](#run-locally)
 
-**Three minutes, no setup.** GitHub displays HTML as source. Download [the walkthrough](site/index.html) and [evaluation dashboard](site/evaluation.html) into the same folder, then open `index.html`. For static hosting, use only the `site/` folder. Inspect six fictional submissions, select a source field and investigate a **$202.00 interest discrepancy**. The walkthrough replays precomputed synthetic results offline.
+**Three minutes, no login.** Inspect six fictional submissions, select a source field and investigate a **$202.00 interest discrepancy**. The demo replays precomputed synthetic results, including a saved Copilot response. For offline use, save [index.html](site/index.html) and [evaluation.html](site/evaluation.html) together and open `index.html`.
 
 [Product Walkthrough](#product-walkthrough) · [Architecture](#how-it-works) · [Copilot and evidence lineage](#copilot-and-evidence-lineage)
 
